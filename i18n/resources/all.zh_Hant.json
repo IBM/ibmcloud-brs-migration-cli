@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "additional-commands-help-menu",
+    "translation": "其他指令"
+  },
+  {
+    "id": "additional-help-topics-header-help-menu",
+    "translation": "其他說明主題"
+  },
+  {
+    "id": "aliases-header-help-menu",
+    "translation": "別名"
+  },
+  {
+    "id": "brs-migration-bad-url-error-message",
+    "translation": " URL 無效：請使用 BRS_MIGRATION_URL 環境變數或鍵入到 credentials 檔以設定基礎 URL。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-long-description",
+    "translation": "取消擱置中或執行中的探索工作。 已登錄的主機不受影響。 若工作已處於終止狀態（`completed`、`failed` 或 `canceled`），則傳回 409。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-short-description",
+    "translation": "取消探索工作。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-job-id-flag-description",
+    "translation": "必要。 探索工作的唯一 ID（job-{uuid4} 格式）。 長度上限為 100 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-create-command-long-description",
+    "translation": "啟動一次性探索工作，以便查詢 IBM Cloud 基礎架構中指定環境（`classic` 或 `vpc`）內的運算與儲存體資源。系統會立即傳回一個 `job_id`；請透過 `GET /migrations/{migration_id}/discover/{job_id}` 進行輪詢，以取得狀態及摘要計數。 跨帳戶探索：提供 `credentials_crn`，其指向 IBM Cloud Secrets Manager 的機密，該機密包含目標帳戶 ID 和 API 金鑰。 移轉服務使用「服務對服務」(S2S) 信任，以在執行期間擷取機密；原始金鑰絕不會被儲存或傳回。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-short-description",
+    "translation": "啟動探索工作。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-flag-description",
+    "translation": "探索工作的運算類型過濾器。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-types-flag-description",
+    "translation": "要包含的運算類型。 省略即可包含所有類型。 允許的清單項目為：virtual_server、bare_metal。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-discover-create-credentials-crn-flag-description",
+    "translation": "IBM Secrets Manager 機密的 CRN，機密包含來源帳戶 ID 和 API 金鑰。 透過 S2S 信任在執行時期擷取。 這是跨帳戶探索所需。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-create-env-flag-description",
+    "translation": "必要。 要探索的基礎架構環境。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-datacenters-flag-description",
+    "translation": "標準資料中心（例如 dal10、wdc07）。 僅限標準。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-flag-description",
+    "translation": "探索工作的地點過濾器。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-regions-flag-description",
+    "translation": "地區（例如：us-south、eu-gb）。 僅限 VPC。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-zones-flag-description",
+    "translation": "所選地區內的各區域（例如：us-south-1）。 僅限 VPC。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-discover-create-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-flag-description",
+    "translation": "探索工作的儲存體類型過濾器。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-types-flag-description",
+    "translation": "要包含的儲存體類型。 省略即可包含所有類型。 允許的清單項目為：block、file、san、local。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-get-command-long-description",
+    "translation": "傳回探索工作的現行狀態及摘要計數。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-short-description",
+    "translation": "取得探索工作。"
+  },
+  {
+    "id": "brs-migration-discover-get-job-id-flag-description",
+    "translation": "必要。 探索工作的唯一 ID（job-{uuid4} 格式）。 長度上限為 100 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-group-long-description",
+    "translation": "Discover 資源的指令。"
+  },
+  {
+    "id": "brs-migration-discover-group-short-description",
+    "translation": "Discover 資源的指令。"
+  },
+  {
+    "id": "brs-migration-discover-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 discover-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-list-command-long-description",
+    "translation": "傳回此移轉的所有探索工作，並依照 `createdAt` 欄位由新到舊排序。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-short-description",
+    "translation": "列出探索工作。"
+  },
+  {
+    "id": "brs-migration-discover-list-env-flag-description",
+    "translation": "依基礎架構環境過濾探索工作。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-discover-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-discover-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-discover-list-state-flag-description",
+    "translation": "依現行狀態過濾探索工作。 允許的值為：pending、running、completed、failed、canceled。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-delete-command-long-description",
+    "translation": "將已登錄的主機從移轉移除。 若作用中工作負載參照了主機，則會傳回 409。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-short-description",
+    "translation": "刪除主機。"
+  },
+  {
+    "id": "brs-migration-host-delete-host-id-flag-description",
+    "translation": "必要。 移轉服務主機 ID（host-{uuid4} 格式）。 長度必須為 41 個字元。"
+  },
+  {
+    "id": "brs-migration-host-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-host-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-get-command-long-description",
+    "translation": "擷取已登錄主機的完整明細記錄，包括即時基礎架構運算屬性。"
+  },
+  {
+    "id": "brs-migration-host-get-command-short-description",
+    "translation": "取得主機。"
+  },
+  {
+    "id": "brs-migration-host-get-host-id-flag-description",
+    "translation": "必要。 移轉服務主機 ID（host-{uuid4} 格式）。 長度必須為 41 個字元。"
+  },
+  {
+    "id": "brs-migration-host-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-host-group-long-description",
+    "translation": "Host 資源的指令。"
+  },
+  {
+    "id": "brs-migration-host-group-short-description",
+    "translation": "Host 資源的指令。"
+  },
+  {
+    "id": "brs-migration-host-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 host-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-host-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-list-command-long-description",
+    "translation": "傳回此移轉之所有已登錄主機的編頁清單。"
+  },
+  {
+    "id": "brs-migration-host-list-command-short-description",
+    "translation": "列出主機。"
+  },
+  {
+    "id": "brs-migration-host-list-env-flag-description",
+    "translation": "依基礎架構環境過濾。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-host-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-host-list-migrated-flag-description",
+    "translation": "依移轉狀態過濾。"
+  },
+  {
+    "id": "brs-migration-host-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-host-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-host-list-type-flag-description",
+    "translation": "依運算類型過濾。 允許的值為：virtual_server、bare_metal。"
+  },
+  {
+    "id": "brs-migration-host-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-register-command-long-description",
+    "translation": "將運算主機登錄到移轉專案中。 服務會透過查詢底層的 IBM Cloud 基礎架構 API，來豐富記錄的內容。"
+  },
+  {
+    "id": "brs-migration-host-register-command-short-description",
+    "translation": "登錄主機。"
+  },
+  {
+    "id": "brs-migration-host-register-datacenter-flag-description",
+    "translation": "標準資料中心 Slug。 當 'env' 為 'classic' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-host-register-env-flag-description",
+    "translation": "必要。 此主機所屬的基礎架構環境。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-host-register-global-identifier-flag-description",
+    "translation": "必要。 主機的原始基礎架構 ID（標準數值 ID 或 VPC UUID）。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-host-register-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-host-register-region-flag-description",
+    "translation": "VPC 地區。 當 'env' 為 'vpc' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-host-register-type-flag-description",
+    "translation": "必要。 主機是虛擬伺服器實例還是裸機伺服器。 允許的值為：virtual_server、bare_metal。"
+  },
+  {
+    "id": "brs-migration-host-register-zone-flag-description",
+    "translation": "VPC 區域。 當 'env' 為 'vpc' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-host-status-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-status-command-long-description",
+    "translation": "直接從底層基礎架構（標準或 VPC）提取主機的即時狀態和資源詳細資料。 運算欄位會在呼叫時從基礎架構 API 重新整理。 為了保持一致性，會傳回與 `GET /migrations/{migration_id}/hosts/{host_id}` 相同的 `Host` 綱目。"
+  },
+  {
+    "id": "brs-migration-host-status-command-short-description",
+    "translation": "取得主機的即時狀態。"
+  },
+  {
+    "id": "brs-migration-host-status-host-id-flag-description",
+    "translation": "必要。 移轉服務主機 ID（host-{uuid4} 格式）。 長度必須為 41 個字元。"
+  },
+  {
+    "id": "brs-migration-host-status-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-list-command-long-description",
+    "translation": "傳回此帳戶下所有移轉專案的編頁清單。"
+  },
+  {
+    "id": "brs-migration-list-command-short-description",
+    "translation": "列出移轉。"
+  },
+  {
+    "id": "brs-migration-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-list-state-flag-description",
+    "translation": "依移轉狀態過濾。 允許的值為：active、completed、deleted。"
+  },
+  {
+    "id": "brs-migration-long-description",
+    "translation": "IBM Cloud Backup and Recovery Migration API 提供了一個 RESTful 介面，以便協調由 IBM Cloud Backup and Recovery (BRS) 支援的標準至 VPC 基礎架構移轉。\n\n所有要求必須使用 `Authorization` 標頭 (`Authorization: Bearer <iam-token>`) 中提供的 IBM Cloud IAM bearer 記號進行鑑別。\n"
+  },
+  {
+    "id": "brs-migration-migration-create-brs-crn-flag-description",
+    "translation": "必要。 此次移轉所依據的 IBM Cloud Backup and Recovery 實例的 CRN。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-create-command-long-description",
+    "translation": "建立新的移轉專案。 所有主機、磁區、工作負載及探索工作均屬於此移轉範圍。 傳回指派的 `id` 和 `crn`。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-short-description",
+    "translation": "建立移轉。"
+  },
+  {
+    "id": "brs-migration-migration-create-description-flag-description",
+    "translation": "此移轉的選用性人類可讀說明。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-create-name-flag-description",
+    "translation": "必要。 此移轉專案的人類可讀名稱。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-long-description",
+    "translation": "永久刪除移轉專案及其所有子資源。 若任何子工作負載有作用中的執行，則傳回 409。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-short-description",
+    "translation": "刪除移轉。"
+  },
+  {
+    "id": "brs-migration-migration-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-get-command-long-description",
+    "translation": "傳回移轉專案的完整詳細資料記錄。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-short-description",
+    "translation": "取得移轉。"
+  },
+  {
+    "id": "brs-migration-migration-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-group-long-description",
+    "translation": "Migration 資源的指令。"
+  },
+  {
+    "id": "brs-migration-migration-group-short-description",
+    "translation": "Migration 資源的指令。"
+  },
+  {
+    "id": "brs-migration-migration-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 migration-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-list-command-long-description",
+    "translation": "傳回此帳戶下所有移轉專案的編頁清單。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-short-description",
+    "translation": "列出移轉。"
+  },
+  {
+    "id": "brs-migration-migration-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-migration-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-list-state-flag-description",
+    "translation": "依移轉狀態過濾。 允許的值為：active、completed、deleted。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-update-command-long-description",
+    "translation": "更新移轉專案的 `name` 或 `description`。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-short-description",
+    "translation": "更新移轉。"
+  },
+  {
+    "id": "brs-migration-migration-update-description-flag-description",
+    "translation": "移轉專案的新說明。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-update-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-migration-update-name-flag-description",
+    "translation": "移轉專案的新名稱。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-short-description",
+    "translation": "管理 IBM Cloud Backup and Recovery Migration API。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-long-description",
+    "translation": "將已登錄的磁區從移轉移除。 若作用中工作負載參照了磁區，則會傳回 409。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-short-description",
+    "translation": "刪除磁區。"
+  },
+  {
+    "id": "brs-migration-volume-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-delete-volume-id-flag-description",
+    "translation": "必要。 移轉服務磁區 ID（vol-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-get-command-long-description",
+    "translation": "擷取已登錄磁區的完整明細記錄，包括現行基礎架構儲存體屬性。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-short-description",
+    "translation": "取得磁區。"
+  },
+  {
+    "id": "brs-migration-volume-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-get-volume-id-flag-description",
+    "translation": "必要。 移轉服務磁區 ID（vol-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-group-long-description",
+    "translation": "Volume 資源的指令。"
+  },
+  {
+    "id": "brs-migration-volume-group-short-description",
+    "translation": "Volume 資源的指令。"
+  },
+  {
+    "id": "brs-migration-volume-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 volume-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-list-command-long-description",
+    "translation": "傳回此移轉之所有已登錄磁區的編頁清單。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-short-description",
+    "translation": "列出磁區。"
+  },
+  {
+    "id": "brs-migration-volume-list-env-flag-description",
+    "translation": "依基礎架構環境過濾。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-volume-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-volume-list-migrated-flag-description",
+    "translation": "依移轉狀態過濾。"
+  },
+  {
+    "id": "brs-migration-volume-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-list-storage-type-flag-description",
+    "translation": "依儲存體類型過濾。 允許的值為：block、file、san、local。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-register-command-long-description",
+    "translation": "將儲存磁區登錄到移轉專案中。 服務會透過查詢底層的 IBM Cloud 基礎架構 API，來豐富記錄的內容。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-short-description",
+    "translation": "登錄磁區。"
+  },
+  {
+    "id": "brs-migration-volume-register-datacenter-flag-description",
+    "translation": "標準資料中心 Slug。 當 'env' 為 'classic' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-register-env-flag-description",
+    "translation": "必要。 此磁區所屬的基礎架構環境。 允許的值為：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-volume-register-global-identifier-flag-description",
+    "translation": "必要。 原始基礎架構磁區 ID（標準數值字串或 VPC UUID）。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-register-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-register-region-flag-description",
+    "translation": "VPC 地區。 當 'env' 為 'vpc' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-register-storage-type-flag-description",
+    "translation": "必要。 磁區的儲存體類型。 允許的值為：block、file、san、local。"
+  },
+  {
+    "id": "brs-migration-volume-register-zone-flag-description",
+    "translation": "VPC 區域。 當 'env' 為 'vpc' 時，這是必要項目。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-update-command-long-description",
+    "translation": "取代已登錄磁區上的 `host_attachments` 陣列。 必須提供完整的取代陣列——這不是合併修補程式。 使用空陣列來清除所有連接。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-short-description",
+    "translation": "更新磁區的主機連接。"
+  },
+  {
+    "id": "brs-migration-volume-update-host-attachments-flag-description",
+    "translation": "必要。 HostAttachment 記錄的完整取代陣列。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-volume-update-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-volume-update-volume-id-flag-description",
+    "translation": "必要。 移轉服務磁區 ID（vol-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-create-command-long-description",
+    "translation": "建立新的移轉工作負載。 工作負載會將來源主機、一個以上資料有效負載，以及選用的排程規則，分組為單一可管理的移轉單位。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-short-description",
+    "translation": "建立工作負載。"
+  },
+  {
+    "id": "brs-migration-workload-create-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-create-name-flag-description",
+    "translation": "工作負載的可選人類可讀名稱。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-create-payloads-flag-description",
+    "translation": "必要。 一個以上包含資料規格的來源到目的地主機對映。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-long-description",
+    "translation": "永久移除移轉服務中的工作負載記錄及所有相關聯歷程（meta 資料清理）。 如果工作負載具有作用中排程，伺服器也會釋放為其佈建的 BRS 資源：  \n- 刪除 BRS 保護群組  \n- 刪除 BRS 保護原則  \n- 將來源主機從 BRS 取消登錄  \n- 刪除每個主機的 BRS 連線  \n- 移除任何與此工作負載相關聯的儲存備份快照  \n\n此呼叫**絕不會**移除來源雲端資源（標準 VSI、VPC VSI、磁區）。 在刪除工作負載記錄之前，請使用 `POST /migrations/{migration_id}/workloads/{workload_id}/complete` 將主機和磁區標記為已移轉。 若目前有進行中的執行 (`state: running`)，則會傳回 409。請先取消作用中的工作，或等待其完成。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-short-description",
+    "translation": "刪除工作負載。"
+  },
+  {
+    "id": "brs-migration-workload-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-delete-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-get-command-long-description",
+    "translation": "傳回移轉工作負載的完整狀態，包括排程、有效負載清單以及前次執行摘要。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-short-description",
+    "translation": "取得工作負載。"
+  },
+  {
+    "id": "brs-migration-workload-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-get-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-group-long-description",
+    "translation": "Workload 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-group-short-description",
+    "translation": "Workload 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 workload-history-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-long-description",
+    "translation": "傳回指定工作負載的所有已完成及進行中執行的時間順序清單，其中包含狀態轉換和錯誤訊息。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-short-description",
+    "translation": "取得工作負載執行歷程。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 workload-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-list-command-long-description",
+    "translation": "傳回此移轉之所有移轉工作負載的編頁清單。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-short-description",
+    "translation": "列出工作負載。"
+  },
+  {
+    "id": "brs-migration-workload-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-workload-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-long-description",
+    "translation": "表示移轉已完成，並觸發下列順序：  \n1. **標記已移轉** — 在此工作負載有效負載所參照的所有來源主機以及來源磁區上設定 `migrated: true`。  \n\n2. **BRS 清理** — 撤銷為此工作負載所佈建的所有 BRS 計費資源（保護群組、保護原則、BRS 連線、備份快照、儲存的回復點）。  \n\n3. **來源資源刪除**（需主動啟用）— 當 `deleteSourceResources` 設定為 `true` 時，服務會發出 IBM Cloud API 呼叫，以刪除原始來源 VSI/BM 及其所連接的磁區。 預設值為\n `false`。此作業不可逆 — 請謹慎使用。\n\n當工作負載成功完成時，狀態將轉為 `state: completed`。 輪詢 `GET /migrations/{migration_id}/workloads/{workload_id}` 以確認轉換；作業完成後，回應會包含 `completedAt`。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-short-description",
+    "translation": "將工作負載標記為已完成。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-delete-source-resources-flag-description",
+    "translation": "當設為 'true' 時，會在 BRS 清理完成後永久刪除原始來源基礎架構資源。 不可逆。 預設值為 false。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-long-description",
+    "translation": "為工作負載新增資料有效負載對映。 有效負載定義了來源磁區，以及該磁區應如何抄寫到目的地。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-short-description",
+    "translation": "將有效負載對映新增至工作負載。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-data-specs-flag-description",
+    "translation": "必要。 此有效負載的一個以上資料規格。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-destination-host-id-flag-description",
+    "translation": "必要。 目的地主機的移轉服務 ID。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-source-host-id-flag-description",
+    "translation": "必要。 來源主機的移轉服務 ID。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-long-description",
+    "translation": "從工作負載移除有效負載對映。 工作負載不得有任何參照此有效負載的作用中執行。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-short-description",
+    "translation": "刪除工作負載的有效負載。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-payload-id-flag-description",
+    "translation": "必要。 移轉服務有效負載 ID（pl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-long-description",
+    "translation": "WorkloadPayload 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-short-description",
+    "translation": "WorkloadPayload 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 workload-payload-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-long-description",
+    "translation": "傳回所有針對指定工作負載登錄的資料與有效負載對映。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-short-description",
+    "translation": "列出工作負載的有效負載。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-long-description",
+    "translation": "取消已接受或正在執行的工作負載執行。 將執行的狀態轉換為 `canceling`。如果執行程序已處於取消中或終止狀態，則傳回 409。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-short-description",
+    "translation": "取消工作負載執行。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-run-id-flag-description",
+    "translation": "必要。 移轉服務執行 ID（run-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-backup-type-flag-description",
+    "translation": "必要。 要執行的備份類型。 預設值是 incremental。 允許的值為：full、incremental。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-long-description",
+    "translation": "立即將工作負載執行排入佇列，跳過其已配置的排程。 伺服器接受要求，並傳回執行 ID。 若系統繁忙，實際執行可能會在稍後立即開始。 輪詢 `GET /migrations/{migration_id}/workloads/{workload_id}/runs/{run_id}` 以取得狀態。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-short-description",
+    "translation": "觸發工作負載的隨需執行。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-long-description",
+    "translation": "傳回特定工作負載執行的現行狀態及 meta 資料。 在觸發隨需執行後，使用此功能來輪詢狀態。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-short-description",
+    "translation": "取得一次執行。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-run-id-flag-description",
+    "translation": "必要。 移轉服務執行 ID（run-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-long-description",
+    "translation": "WorkloadRun 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-short-description",
+    "translation": "WorkloadRun 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-all-pages-flag-description",
+    "translation": "呼叫多個要求，以顯示 workload-run-list 之集合的所有頁面。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-long-description",
+    "translation": "傳回給定工作負載的所有執行歷程（包括排程執行和隨需執行），並依 `startedAt` 由高至低排序。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-short-description",
+    "translation": "列出工作負載的執行。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-limit-flag-description",
+    "translation": "每頁可傳回的資源數上限 (1–100)。 預設值為 50。 上限值為 100。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-run-type-flag-description",
+    "translation": "依執行類型（排程或隨需）過濾。 允許的值為：scheduled、on_demand。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-start-flag-description",
+    "translation": "分頁游標 — 先前回應中的 'next' 值。 長度上限為 512 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-status-flag-description",
+    "translation": "依執行狀態過濾。 允許的清單項目為：accepted、running、canceling、canceled、succeeded、failed。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-long-description",
+    "translation": "從工作負載移除抄寫排程，並將其還原為 `created` 狀態。 任何正在進行中的執行都允許完成。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-short-description",
+    "translation": "從工作負載移除排程。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-long-description",
+    "translation": "傳回指定工作負載的現行備份與抄寫排程。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-short-description",
+    "translation": "取得工作負載的排程。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-long-description",
+    "translation": "WorkloadSchedule 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-short-description",
+    "translation": "WorkloadSchedule 資源的指令。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-flag-description",
+    "translation": "指定保護原則的備份排程和保留。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-log-flag-description",
+    "translation": "指定資料庫工作負載的日誌備份排程設定。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-regular-flag-description",
+    "translation": "指定增量備份與完整備份的排程設定及保留。 當提供 'incremental' 或 'full' 時，也必須同時提供 'retention' — 如果有排程存在但未指定保留，BRS API 會傳回 400。 若未提供任何排程，服務會自動套用預設的每日增量備份，並保留 30 天的資料。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-blackout-window-flag-description",
+    "translation": "必要。 不啟動新執行的中斷時段清單。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-long-description",
+    "translation": "建立或完全取代工作負載的抄寫排程。 若工作負載處於 `created` 狀態，則觸發非同步移轉設定。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-short-description",
+    "translation": "設定或取代工作負載的排程。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-description-flag-description",
+    "translation": "排程的選用說明。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-extended-retention-flag-description",
+    "translation": "必要。 在正常保留時間之上額外套用的保留原則。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。 長度上限為 1000 個項目。 長度下限為 0 個項目。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-migration-id-flag-description",
+    "translation": "必要。 移轉專案 ID（mgr-{uuid4} 格式）。 長度必須為 40 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-name-flag-description",
+    "translation": "排程/保留原則的人類可讀名稱。 長度上限為 1024 個字元。 長度下限為 1 個字元。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-flag-description",
+    "translation": "控制如何重試失敗的執行。 它應該是一個 JSON 字串，或者是以 @ 開頭的 JSON 檔案路徑。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retries-flag-description",
+    "translation": "將執行標記為失敗之前的允許重試次數。 最大值為 10。 最小值為 0。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retry-interval-mins-flag-description",
+    "translation": "每次重試之間需等待的分鐘數。 最大值為 1440。 最小值為 1。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-workload-id-flag-description",
+    "translation": "必要。 移轉服務工作負載 ID（wl-{uuid4} 格式）。 長度必須為 39 個字元。"
+  },
+  {
+    "id": "commands-header-help-menu",
+    "translation": "指令"
+  },
+  {
+    "id": "config-command-long-description",
+    "translation": "用於控制/檢視廣域選項的持續性配置的指令。"
+  },
+  {
+    "id": "config-command-short-description",
+    "translation": "控制持續性配置。"
+  },
+  {
+    "id": "config-error",
+    "translation": "無法配置外掛程式"
+  },
+  {
+    "id": "config-get-command-long-description",
+    "translation": "取得特定選項的目前設定值。"
+  },
+  {
+    "id": "config-get-command-short-description",
+    "translation": "列印選項目前設定的配置值。"
+  },
+  {
+    "id": "config-get-subcommand-long-description",
+    "translation": "取得 '{{.NAME}}' 選項目前設定的值。"
+  },
+  {
+    "id": "config-get-subcommand-read-error",
+    "translation": "讀取值時發生錯誤。"
+  },
+  {
+    "id": "config-get-subcommand-short-description",
+    "translation": "列印目前為 '{{.NAME}}' 設定的值"
+  },
+  {
+    "id": "config-list-command-long-description",
+    "translation": "列出所有目前設定的配置值。"
+  },
+  {
+    "id": "config-list-command-short-description",
+    "translation": "列印目前設定的配置值。"
+  },
+  {
+    "id": "config-list-read-error",
+    "translation": "讀取 '{{.NAME}}' 時發生錯誤：將不會顯示它。"
+  },
+  {
+    "id": "config-set-command-long-description",
+    "translation": "設定特定選項的新配置值。"
+  },
+  {
+    "id": "config-set-command-short-description",
+    "translation": "設定選項的配置值。"
+  },
+  {
+    "id": "config-set-subcommand-long-description",
+    "translation": "設定 '{{.NAME}}' 選項的新值。"
+  },
+  {
+    "id": "config-set-subcommand-short-description",
+    "translation": "設定 '{{.NAME}}' 的值"
+  },
+  {
+    "id": "config-subcommand-no-value-set",
+    "translation": "未設定任何值。 請使用 'set' 指令來設定值。"
+  },
+  {
+    "id": "config-subcommand-set-error",
+    "translation": "設定配置值時發生錯誤。"
+  },
+  {
+    "id": "config-subcommand-unset-error",
+    "translation": "取消設定配置值時發生錯誤。"
+  },
+  {
+    "id": "config-unset-command-long-description",
+    "translation": "取消設定特定選項目前設定的值。"
+  },
+  {
+    "id": "config-unset-command-short-description",
+    "translation": "取消設定選項的配置值。"
+  },
+  {
+    "id": "config-unset-subcommand-long-description",
+    "translation": "取消設定 '{{.NAME}}' 選項目前設定的值。"
+  },
+  {
+    "id": "config-unset-subcommand-short-description",
+    "translation": "取消設定 '{{.NAME}}' 的值"
+  },
+  {
+    "id": "confirm-delete",
+    "translation": "您確定要刪除嗎？"
+  },
+  {
+    "id": "confirmation-error",
+    "translation": "無法解析確認。"
+  },
+  {
+    "id": "credentials-error",
+    "translation": "無法鑑別外掛程式。\n您必須使用 'ibmcloud login' 登入，將認證匯出為環境變數，或將它們儲存在認證檔中。\n如需相關資訊，請參閱 https://github.com/IBM/ibm-cloud-sdk-common/blob/main/README.md#define-configuration-properties。\n錯誤"
+  },
+  {
+    "id": "empty-error-response-message",
+    "translation": "服務傳回了沒有內容的錯誤回應。 請參閱錯誤資訊"
+  },
+  {
+    "id": "error-getting-query-param",
+    "translation": "從 URL 擷取下一頁查詢參數時發生錯誤。"
+  },
+  {
+    "id": "examples-header-help-menu",
+    "translation": "範例"
+  },
+  {
+    "id": "extraneous-json-field",
+    "translation": "JSON 旗標 '{{.FLAG_NAME}}' 中有不受支援的欄位：'{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "extraneous-json-fields",
+    "translation": "JSON 旗標 '{{.FLAG_NAME}}' 中有多個不受支援的欄位：'{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "file-closing-error",
+    "translation": "關閉檔案 '{{.FILENAME}}' 時發生錯誤"
+  },
+  {
+    "id": "file-conversion-error",
+    "translation": "介面轉換：檔案引數不是 io.ReadCloser"
+  },
+  {
+    "id": "file-opening-error",
+    "translation": "開啟檔案 '{{.FILENAME}}' 時發生錯誤"
+  },
+  {
+    "id": "file-reading-error",
+    "translation": "讀取檔案 '{{.FILENAME}}' 時發生錯誤"
+  },
+  {
+    "id": "file-response-error",
+    "translation": "將回應寫入檔案 '{{.FILENAME}}' 時發生錯誤"
+  },
+  {
+    "id": "final-usage-line-help-menu",
+    "translation": "使用 \"ibmcloud {{.COMMAND_PATH}} <command> --help\" 以取得指令的相關資訊。"
+  },
+  {
+    "id": "flag-validation-error-empty-string",
+    "translation": "所需的 {{.FLAG}} 選項不得為空。"
+  },
+  {
+    "id": "flag-validation-error-required-flag",
+    "translation": "{{.FLAG}} 選項是必要項目。"
+  },
+  {
+    "id": "force-flag-description",
+    "translation": "強制執行此作業，無需確認。"
+  },
+  {
+    "id": "global-options-header-help-menu",
+    "translation": "廣域選項"
+  },
+  {
+    "id": "jmes-query-global-flag-description",
+    "translation": "提供 JMESPath 查詢以自訂輸出。"
+  },
+  {
+    "id": "jmespath-application-error",
+    "translation": "將 JmesPath 查詢套用至結果時發生錯誤"
+  },
+  {
+    "id": "jmespath-compile-error",
+    "translation": "編譯下列 JmesPath 查詢時發生錯誤：'{{.QUERY}}'"
+  },
+  {
+    "id": "jmespath-queries-assertion-error",
+    "translation": "設定 JMESPath 查詢時發生錯誤。 引數類型必須是 `JMESPathQueries`，而不得為 `{{.TYPE}}`。"
+  },
+  {
+    "id": "json-conversion-error",
+    "translation": "將回應物件轉換為 JSON 時發生錯誤"
+  },
+  {
+    "id": "json-parsing-error",
+    "translation": "剖析 JSON 旗標 '{{.FLAG_NAME}}' 時發生錯誤"
+  },
+  {
+    "id": "log-file-creation-error",
+    "translation": "建立日誌檔 '{{.PATH}}' 時發生錯誤：\n{{.ERROR}}\n\n"
+  },
+  {
+    "id": "missing-flags-argument-error",
+    "translation": "旗標需要引數：{{.FLAG}}"
+  },
+  {
+    "id": "missing-required-flags-error",
+    "translation": "未設定必要旗標 {{.FLAGS}}"
+  },
+  {
+    "id": "mutually-exclusive-fields",
+    "translation": "{{.FLAG_NAME}} 選項與其可個別設定的子欄位選項互相排斥。"
+  },
+  {
+    "id": "name-header-help-menu",
+    "translation": "名稱"
+  },
+  {
+    "id": "next-page-command-message",
+    "translation": "若要擷取下一頁結果，請執行 'ibmcloud {{.ARGS}}'"
+  },
+  {
+    "id": "no-credentials",
+    "translation": "未提供任何認證。"
+  },
+  {
+    "id": "no-data-for-table",
+    "translation": "沒有可顯示的項目"
+  },
+  {
+    "id": "no-service-response-error",
+    "translation": "服務未傳回任何資訊"
+  },
+  {
+    "id": "operation-metadata-assertion-error",
+    "translation": "設定作業 meta 資料時發生錯誤。 引數類型必須是 `OperationMetadata`，而不得為 `{{.TYPE}}`。"
+  },
+  {
+    "id": "options-header-help-menu",
+    "translation": "選項"
+  },
+  {
+    "id": "output-file-confirmation",
+    "translation": "寫入 {{.FILENAME}} 的輸出"
+  },
+  {
+    "id": "output-global-flag-description",
+    "translation": "選擇輸出格式 - 可以是 'json'、'yaml'、'tui' 或 'table'。"
+  },
+  {
+    "id": "parsing-error",
+    "translation": "將旗標 '{{.FLAG_NAME}}' 剖析為 '{{.TYPE}}' 時發生錯誤"
+  },
+  {
+    "id": "prefetch-error",
+    "translation": "無法預先提取 If-Match 標頭的資源"
+  },
+  {
+    "id": "quiet-global-flag-description",
+    "translation": "抑制詳細訊息。"
+  },
+  {
+    "id": "response-processing-error",
+    "translation": "無法發出要求，或無法處理回應。 請參閱錯誤資訊"
+  },
+  {
+    "id": "root-command-error",
+    "translation": "執行指令時發生錯誤"
+  },
+  {
+    "id": "service-url-global-flag-description",
+    "translation": "提供 API 的基本端點 URL。"
+  },
+  {
+    "id": "show-help",
+    "translation": "顯示說明"
+  },
+  {
+    "id": "suggestions",
+    "translation": "類似指令：\n {{.SUGGESTIONS}}\n"
+  },
+  {
+    "id": "truncated-table",
+    "translation": "已截斷原始結果，以避免超出視窗的寬度。（隱藏{{.TRUNCATED_COLUMNS}} 個直欄）"
+  },
+  {
+    "id": "tui-app-error",
+    "translation": "執行 TUI 視圖時發生錯誤。 "
+  },
+  {
+    "id": "tui-button-cancel",
+    "translation": "取消"
+  },
+  {
+    "id": "tui-button-ok",
+    "translation": "確定"
+  },
+  {
+    "id": "tui-button-quit",
+    "translation": "退出"
+  },
+  {
+    "id": "tui-button-save",
+    "translation": "儲存"
+  },
+  {
+    "id": "tui-close",
+    "translation": "回上一個表格"
+  },
+  {
+    "id": "tui-down",
+    "translation": "下移"
+  },
+  {
+    "id": "tui-end",
+    "translation": "跳至結尾"
+  },
+  {
+    "id": "tui-end-key",
+    "translation": "結束"
+  },
+  {
+    "id": "tui-enter-key",
+    "translation": "輸入"
+  },
+  {
+    "id": "tui-esc-key",
+    "translation": "Esc 鍵"
+  },
+  {
+    "id": "tui-exit-prompt",
+    "translation": "您想退出應用程式嗎？"
+  },
+  {
+    "id": "tui-header-path",
+    "translation": "路徑："
+  },
+  {
+    "id": "tui-help",
+    "translation": "顯示說明"
+  },
+  {
+    "id": "tui-help-dialog-title",
+    "translation": "說明"
+  },
+  {
+    "id": "tui-home-key",
+    "translation": "首頁"
+  },
+  {
+    "id": "tui-left",
+    "translation": "左移"
+  },
+  {
+    "id": "tui-pagedown",
+    "translation": "下移一頁"
+  },
+  {
+    "id": "tui-pagedown-key",
+    "translation": "下一頁"
+  },
+  {
+    "id": "tui-pageup",
+    "translation": "上移一頁"
+  },
+  {
+    "id": "tui-pageup-key",
+    "translation": "上一頁"
+  },
+  {
+    "id": "tui-path",
+    "translation": "路徑"
+  },
+  {
+    "id": "tui-quit",
+    "translation": "退出"
+  },
+  {
+    "id": "tui-right",
+    "translation": "右移"
+  },
+  {
+    "id": "tui-save-table-dialog-title",
+    "translation": "儲存表格"
+  },
+  {
+    "id": "tui-save-table-error",
+    "translation": "將表格寫入檔案 '{{.PATH}}' 時發生錯誤：{{.ERROR}}"
+  },
+  {
+    "id": "tui-save-table-long",
+    "translation": "將現行表格寫入檔案 (JSON)"
+  },
+  {
+    "id": "tui-select-cell",
+    "translation": "選取資料格"
+  },
+  {
+    "id": "tui-start",
+    "translation": "開始"
+  },
+  {
+    "id": "tui-up",
+    "translation": "上移"
+  },
+  {
+    "id": "unknown-flag-error",
+    "translation": "不明旗標：{{.FLAG}}"
+  },
+  {
+    "id": "unknown-shorthand-flag-error",
+    "translation": "{{.GIVEN_SHORTHANDS}} 中的不明速記旗標：{{.UNKNOWN_SHORTHAND}}"
+  },
+  {
+    "id": "unregistered-command",
+    "translation": "'{{.COMMAND}}' 不是已登錄的指令。 請參閱 'ibmcloud {{.NAMESPACE}} help'。"
+  },
+  {
+    "id": "usage-header-help-menu",
+    "translation": "使用情形"
+  },
+  {
+    "id": "version-global-flag",
+    "translation": "外掛程式的版本。"
+  },
+  {
+    "id": "version-header-help-menu",
+    "translation": "版本"
+  },
+  {
+    "id": "yaml-conversion-error",
+    "translation": "將結果轉換為 YAML 時發生錯誤"
+  }
+]
