@@ -1,0 +1,27 @@
+.DS_Store
+
+# executables
+main
+bin/
+
+# extra files
+./resources/
+
+# SDK generator
+.openapi-generator-ignore
+.openapi-generator/VERSION
+/.project
+
+# credentials files
+*.env
+
+# IDE files
+*.idea
+.vscode/
+*.log
+
+# coverage
+coverage.txt
+
+# from CLI
+.bluemix/

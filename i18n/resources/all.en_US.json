@@ -1,0 +1,1510 @@
+[
+  {
+    "id": "backup-recovery-migration-short-description",
+    "translation": "Manage IBM Cloud Backup and Recovery Migration API."
+  },
+  {
+    "id": "backup-recovery-migration-long-description",
+    "translation": "Orchestrate and manage workload migrations using IBM Cloud Backup and Recovery (BRS) backup and restore capabilities."
+  },
+  {
+    "id": "backup-recovery-migration-bad-url-error-message",
+    "translation": "Invalid URL: Set the base URL with the BRS_MIGRATION_URL environment variable or key in a credentials file."
+  },
+  {
+    "id": "service-url-global-flag-description",
+    "translation": "Provide the base endpoint URL for the API."
+  },
+  {
+    "id": "quiet-global-flag-description",
+    "translation": "Suppresses verbose messages."
+  },
+  {
+    "id": "force-flag-description",
+    "translation": "Force the operation without confirmation."
+  },
+  {
+    "id": "mutually-exclusive-fields",
+    "translation": "The {{.FLAG_NAME}} option is mutually exclusive with its individually settable sub-field options."
+  },
+  {
+    "id": "config-command-short-description",
+    "translation": "Control persistent configuration."
+  },
+  {
+    "id": "config-command-long-description",
+    "translation": "Command for controlling/viewing persistent configuration of global options."
+  },
+  {
+    "id": "config-list-command-short-description",
+    "translation": "Print the currently set config values."
+  },
+  {
+    "id": "config-list-command-long-description",
+    "translation": "List out all of the currently set config values."
+  },
+  {
+    "id": "config-list-read-error",
+    "translation": "Error reading '{{.NAME}}': it will not be displayed."
+  },
+  {
+    "id": "config-get-command-short-description",
+    "translation": "Print the currently set config value of an option."
+  },
+  {
+    "id": "config-get-command-long-description",
+    "translation": "Get the currently set value for a specific option."
+  },
+  {
+    "id": "config-get-subcommand-short-description",
+    "translation": "Print the value currently set for '{{.NAME}}'"
+  },
+  {
+    "id": "config-get-subcommand-long-description",
+    "translation": "Get the currently set value for the '{{.NAME}}' option."
+  },
+  {
+    "id": "config-get-subcommand-read-error",
+    "translation": "Error reading value."
+  },
+  {
+    "id": "config-subcommand-no-value-set",
+    "translation": "No value has been set. Use the 'set' command to set a value."
+  },
+  {
+    "id": "config-unset-command-short-description",
+    "translation": "Unset the config value of an option."
+  },
+  {
+    "id": "config-unset-command-long-description",
+    "translation": "Unset the currently set value for a specific option."
+  },
+  {
+    "id": "config-unset-subcommand-short-description",
+    "translation": "Unset the value for '{{.NAME}}'"
+  },
+  {
+    "id": "config-unset-subcommand-long-description",
+    "translation": "Unset the currently set value for the '{{.NAME}}' option."
+  },
+  {
+    "id": "config-subcommand-unset-error",
+    "translation": "Error unsetting config value."
+  },
+  {
+    "id": "config-set-command-short-description",
+    "translation": "Set a config value for an option."
+  },
+  {
+    "id": "config-set-command-long-description",
+    "translation": "Set a new config value for a specific option."
+  },
+  {
+    "id": "config-set-subcommand-short-description",
+    "translation": "Set a value for '{{.NAME}}'"
+  },
+  {
+    "id": "config-set-subcommand-long-description",
+    "translation": "Set a new value for the '{{.NAME}}' option."
+  },
+  {
+    "id": "config-subcommand-set-error",
+    "translation": "Error setting config value."
+  },
+  {
+    "id": "backup-recovery-migration-migration-group-short-description",
+    "translation": "Commands for Migration resource."
+  },
+  {
+    "id": "backup-recovery-migration-migration-group-long-description",
+    "translation": "Commands for Migration resource."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-command-short-description",
+    "translation": "Create a migration."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-command-long-description",
+    "translation": "Creates a new migration project. All hosts, volumes, workloads, and discovery jobs are scoped to this migration. Returns the assigned `id` and `crn`."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-name-flag-description",
+    "translation": "Required. Human-readable name for this migration project. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-brs-crn-flag-description",
+    "translation": "Required. CRN of the IBM Cloud Backup and Recovery instance backing this migration. The maximum length is 256 characters. The minimum length is 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-create-description-flag-description",
+    "translation": "Optional human-readable description of this migration. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-command-short-description",
+    "translation": "List migrations."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-command-long-description",
+    "translation": "Returns a paginated list of all migration projects for this account."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-state-flag-description",
+    "translation": "Filter by migration state. Allowable values are: active, completed, deleted."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for migration-list."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-command-short-description",
+    "translation": "List migrations for a BRS instance."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-command-long-description",
+    "translation": "Returns a paginated list of migration projects under the BRS service instance identified by the `brs_instance` path parameter."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-state-flag-description",
+    "translation": "Filter by migration state. Allowable values are: active, completed, deleted."
+  },
+  {
+    "id": "backup-recovery-migration-migration-list-instance-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for migration-list-instance."
+  },
+  {
+    "id": "backup-recovery-migration-migration-get-command-short-description",
+    "translation": "Get a migration."
+  },
+  {
+    "id": "backup-recovery-migration-migration-get-command-long-description",
+    "translation": "Returns the full detail record for a migration project."
+  },
+  {
+    "id": "backup-recovery-migration-migration-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-command-short-description",
+    "translation": "Update a migration."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-command-long-description",
+    "translation": "Updates the `name` or `description` of a migration project."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-name-flag-description",
+    "translation": "New name for the migration project. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-update-description-flag-description",
+    "translation": "New description for the migration project. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-migration-delete-command-short-description",
+    "translation": "Delete a migration."
+  },
+  {
+    "id": "backup-recovery-migration-migration-delete-command-long-description",
+    "translation": "Deletes a migration project. The outcome depends on whether the migration ever executed a workload run. A migration that never ran (draft) is permanently purged, including its hosts, volumes, discovery jobs, workloads and action triggers, and the BRS constructs provisioned for its workloads are released. A migration with at least one run (any status) is soft-deleted so it remains auditable: discovery jobs, hosts and volumes not referenced by any workload, and pending action triggers are purged, and infrastructure re-registration locks are released, while workloads, runs, payload states and referenced hosts and volumes are retained. Returns 409 if any child workload is in an active state (setting_up, running, canceling, completing) or is still being deleted (deleting). Returns 404 if the migration does not exist or was already deleted. The operation is idempotent, so a failed delete can be retried. The checks and the purge are not atomic: do not create workloads, runs, hosts or volumes under a migration while it is being deleted. A resource created concurrently may be missed by the active-workload check or purged as unreferenced."
+  },
+  {
+    "id": "backup-recovery-migration-migration-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-migration-delete-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-migration-delete-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-group-short-description",
+    "translation": "Commands for Host resource."
+  },
+  {
+    "id": "backup-recovery-migration-host-group-long-description",
+    "translation": "Commands for Host resource."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-command-short-description",
+    "translation": "List hosts."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-command-long-description",
+    "translation": "Returns a paginated list of all registered hosts for this migration."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-env-flag-description",
+    "translation": "Filter by infrastructure environment. Allowable values are: classic, vpc."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-type-flag-description",
+    "translation": "Filter by compute type. Allowable values are: virtual_server, bare_metal."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-migrated-flag-description",
+    "translation": "Filter by migration status."
+  },
+  {
+    "id": "backup-recovery-migration-host-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for host-list."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-command-short-description",
+    "translation": "Get a host."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-command-long-description",
+    "translation": "Retrieves the full record for a registered host."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-get-host-id-flag-description",
+    "translation": "Required. The migration service host ID (host-{uuid4} format). Length must be 41 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-command-short-description",
+    "translation": "Get the live status of a host."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-command-long-description",
+    "translation": "Returns the current state and resource details of the host. Uses the same `Host` schema as the get host endpoint."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-host-status-host-id-flag-description",
+    "translation": "Required. The migration service host ID (host-{uuid4} format). Length must be 41 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-group-short-description",
+    "translation": "Commands for Volume resource."
+  },
+  {
+    "id": "backup-recovery-migration-volume-group-long-description",
+    "translation": "Commands for Volume resource."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-command-short-description",
+    "translation": "List volumes."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-command-long-description",
+    "translation": "Returns a paginated list of all registered volumes for this migration."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-env-flag-description",
+    "translation": "Filter by infrastructure environment. Allowable values are: classic, vpc."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-storage-type-flag-description",
+    "translation": "Filter by storage type. Allowable values are: block, file, san, local."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-migrated-flag-description",
+    "translation": "Filter by migration status."
+  },
+  {
+    "id": "backup-recovery-migration-volume-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for volume-list."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-command-short-description",
+    "translation": "Get a volume."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-command-long-description",
+    "translation": "Retrieves the full record for a registered volume."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-get-volume-id-flag-description",
+    "translation": "Required. The migration service volume ID (vol-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-command-short-description",
+    "translation": "Update a volume's host attachments."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-command-long-description",
+    "translation": "Replaces the `host_attachments` array on a registered volume. The full replacement array must be supplied — this is not a merge patch. Use an empty array to clear all attachments."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-volume-id-flag-description",
+    "translation": "Required. The migration service volume ID (vol-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-volume-update-host-attachments-flag-description",
+    "translation": "Required. Full replacement array of HostAttachment records. It should be a JSON string or a path to a JSON file prepended with @. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-group-short-description",
+    "translation": "Commands for Workload resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-group-long-description",
+    "translation": "Commands for Workload resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-command-short-description",
+    "translation": "Create a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-command-long-description",
+    "translation": "Creates a migration workload. A workload groups one or more payloads and an optional schedule."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-payloads-flag-description",
+    "translation": "Required. One or more source-to-destination host mappings with data specifications. It should be a JSON string or a path to a JSON file prepended with @. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-name-flag-description",
+    "translation": "Optional human-readable name for the workload. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-create-workload-type-flag-description",
+    "translation": "Migration type. Determines the allowed source and destination host environments. The default value is classic_to_vpc. Allowable values are: classic_to_vpc, vpc_to_vpc."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-command-short-description",
+    "translation": "List workloads."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-command-long-description",
+    "translation": "Returns a paginated list of all migration workloads for this migration."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for workload-list."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-command-short-description",
+    "translation": "Get a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-command-long-description",
+    "translation": "Returns a migration workload, including its state, payloads, and schedule."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-get-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-command-short-description",
+    "translation": "Delete a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-command-long-description",
+    "translation": "Deletion is asynchronous. The workload moves to `state: deleting` and the call returns `202`. If deletion fails, the workload stays in `state: deleting`; repeating `DELETE` retries the cleanup. Backup resources created for the workload are removed. Source resources (Classic and VPC servers, volumes) are **not** deleted. Call `POST .../complete` first to mark hosts and volumes as migrated. Returns 409 if the workload has an active run. Cancel the run or wait for it to finish."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-delete-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-command-short-description",
+    "translation": "Mark a workload as complete."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-command-long-description",
+    "translation": "Marks the migration as complete. The workload must have at least one successful run. This call: 1. Marks the source hosts and volumes in the workload as `migrated`. 2. Removes the backup resources created for the workload. 3. If `delete_source_resources` is `true`, deletes the original source servers and volumes. This cannot be undone. The workload moves to `state: completing`, then `state: completed` on success. Poll `GET /migrations/{migration_id}/workloads/{workload_id}` to check the state. `completed_at` is set when the operation finishes."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-mark-complete-delete-source-resources-flag-description",
+    "translation": "When 'true', deletes the original source servers and volumes. This cannot be undone. The default value is false."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-command-short-description",
+    "translation": "Get workload execution history."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-command-long-description",
+    "translation": "Returns a chronological list of all completed and in-progress runs for the specified workload, including state transitions and error messages."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-history-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for workload-history-list."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-group-short-description",
+    "translation": "Commands for WorkloadSchedule resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-group-long-description",
+    "translation": "Commands for WorkloadSchedule resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-command-short-description",
+    "translation": "Get the schedule for a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-command-long-description",
+    "translation": "Returns the current backup-and-replication schedule for the specified workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-get-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-command-short-description",
+    "translation": "Set or replace the schedule for a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-command-long-description",
+    "translation": "Creates or replaces the schedule for a workload. If the workload is `created`, it moves to `setting_up`, then to `scheduled` when ready."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-blackout-window-flag-description",
+    "translation": "Required. Time windows when new runs are not started. It should be a JSON string or a path to a JSON file prepended with @. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-extended-retention-flag-description",
+    "translation": "Required. Extra retention rules applied on top of regular retention. It should be a JSON string or a path to a JSON file prepended with @. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-backup-policy-flag-description",
+    "translation": "Specifies the backup schedule and retentions of a protection policy. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-name-flag-description",
+    "translation": "Human-readable name for the schedule / protection policy. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-description-flag-description",
+    "translation": "Optional description of the schedule. The maximum length is 1024 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-retry-options-flag-description",
+    "translation": "Controls how failed runs are retried. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-backup-policy-regular-flag-description",
+    "translation": "Incremental and full backup schedules with retention. If 'incremental' or 'full' is set, 'retention' is required. If neither is set, a default daily incremental backup with 30-day retention is used. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-backup-policy-log-flag-description",
+    "translation": "Specifies log backup schedule settings for database workloads. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-retry-options-retries-flag-description",
+    "translation": "Number of retry attempts before the run is marked failed. The maximum value is 10. The minimum value is 0."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-set-retry-options-retry-interval-mins-flag-description",
+    "translation": "Minutes to wait between retry attempts. The maximum value is 1440. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-command-short-description",
+    "translation": "Remove the schedule from a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-command-long-description",
+    "translation": "Removes the replication schedule from a workload, returning it to the `created` state. Any in-progress run is allowed to finish."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-schedule-delete-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-group-short-description",
+    "translation": "Commands for WorkloadPayload resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-group-long-description",
+    "translation": "Commands for WorkloadPayload resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-command-short-description",
+    "translation": "Add payload mappings to a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-command-long-description",
+    "translation": "Adds a payload to the workload. A payload maps a source volume to a destination. Allowed only when the workload is `created`, `succeeded`, or `failed` with no active schedule, and no run is active. Otherwise returns 409. Also returns 409 if the source host is already used by another active workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-source-host-id-flag-description",
+    "translation": "Required. Migration service ID of the source host. Length must be 41 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-destination-host-id-flag-description",
+    "translation": "Required. Migration service ID of the destination host. Length must be 41 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-create-data-specs-flag-description",
+    "translation": "Required. One or more data specifications for this payload. It should be a JSON string or a path to a JSON file prepended with @. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-command-short-description",
+    "translation": "List payloads for a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-command-long-description",
+    "translation": "Returns all data-payload mappings registered against the specified workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for workload-payload-list."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-command-short-description",
+    "translation": "Delete a workload payload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-command-long-description",
+    "translation": "Removes a payload mapping from the workload. Allowed only while the workload is `created`, `succeeded`, or `failed` without an active schedule, and has no active run; any other state returns 409."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-payload-delete-payload-id-flag-description",
+    "translation": "Required. The migration service payload ID (pl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-group-short-description",
+    "translation": "Commands for WorkloadRun resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-group-long-description",
+    "translation": "Commands for WorkloadRun resource."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-command-short-description",
+    "translation": "Trigger an on-demand run for a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-command-long-description",
+    "translation": "Starts a run of the workload now, without waiting for its schedule. Allowed from `created`, `scheduled`, `succeeded`, or from `failed` when no schedule is active. Returns a run ID. Poll `GET /migrations/{migration_id}/workloads/{workload_id}/runs/{run_id}` for status."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-create-backup-type-flag-description",
+    "translation": "Required. Type of backup to execute. Allowable values are: full, incremental."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-command-short-description",
+    "translation": "List runs for a workload."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-command-long-description",
+    "translation": "Returns the history of all runs (scheduled and on-demand) for the given workload, ordered by `started_at` descending."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-status-flag-description",
+    "translation": "Filter by run status. Allowable list items are: accepted, running, canceling, canceled, succeeded, failed. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-run-type-flag-description",
+    "translation": "Filter by run type (scheduled or on-demand). Allowable values are: scheduled, on_demand."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for workload-run-list."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-command-short-description",
+    "translation": "Get a single run."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-command-long-description",
+    "translation": "Returns the current state and metadata for a specific workload run. Use this to poll status after triggering an on-demand run."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-get-run-id-flag-description",
+    "translation": "Required. The migration service run ID (run-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-command-short-description",
+    "translation": "Cancel a workload run."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-command-long-description",
+    "translation": "Cancels an accepted or running workload run. Transitions the run to `canceling`. Returns 409 if the run is already canceling or in a terminal state."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-workload-id-flag-description",
+    "translation": "Required. The migration service workload ID (wl-{uuid4} format). Length must be 39 characters."
+  },
+  {
+    "id": "backup-recovery-migration-workload-run-cancel-run-id-flag-description",
+    "translation": "Required. The migration service run ID (run-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-group-short-description",
+    "translation": "Commands for Discover resource."
+  },
+  {
+    "id": "backup-recovery-migration-discover-group-long-description",
+    "translation": "Commands for Discover resource."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-command-short-description",
+    "translation": "Start a discovery job."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-command-long-description",
+    "translation": "Starts a discovery job for `classic` or `vpc` resources in the specified environment. Returns a `job_id` immediately. Poll `GET /migrations/{migration_id}/discover/{job_id}` for status and counts. Classic discovery (`env=classic`) requires `credentials_crn`: the CRN of an IAM trusted profile in the account that owns the Classic resources. The profile must trust this BRS service instance and have these Classic permissions: View Virtual Server Details, View Hardware Details, and Storage Manage. No secret is stored. If the profile cannot be used, the job fails with a `message` explaining why. `credentials_crn` is not allowed for `env=vpc`."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-env-flag-description",
+    "translation": "Required. Infrastructure environment to discover. Allowable values are: classic, vpc."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-location-flag-description",
+    "translation": "Required. Location to discover. For 'env=classic': a Classic Infrastructure datacenter code (three letters and two digits, e.g. 'dal10', 'wdc07'). For 'env=vpc': a VPC availability zone (e.g. 'us-south-1', 'eu-de-2'). The format must match 'env'; a Classic datacenter with 'env=vpc', or a VPC zone with 'env=classic', returns 400. The maximum length is 32 characters. The minimum length is 3 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-vpc-id-flag-description",
+    "translation": "VPC resource ID scoping discovery to a specific VPC. Required when 'env=vpc'; must not be provided when 'env=classic'. The maximum length is 128 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-credentials-crn-flag-description",
+    "translation": "CRN of an IAM trusted profile in the account that owns the Classic resources. Required when 'env=classic'; not allowed when 'env=vpc'. Expected form: 'crn:v1:bluemix:public:iam-identity::a/<account-id>::profile:Profile-<uuid>'. The profile must trust this BRS service instance and have these Classic permissions: View Virtual Server Details, View Hardware Details, and Storage Manage. No secret is stored. The maximum length is 256 characters. The minimum length is 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-compute-flag-description",
+    "translation": "Compute type filter for a discovery job. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-storage-flag-description",
+    "translation": "Storage type filter for a discovery job. It should be a JSON string or a path to a JSON file prepended with @."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-compute-types-flag-description",
+    "translation": "Compute types to include. Omit to include all types. Allowable list items are: virtual_server, bare_metal. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-discover-create-storage-types-flag-description",
+    "translation": "Storage types to include. Omit to include all types. Allowable list items are: block, file, san, local. The maximum length is 1000 items. The minimum length is 0 items."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-command-short-description",
+    "translation": "List discovery jobs."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-command-long-description",
+    "translation": "Returns all discovery jobs for this migration, ordered by `createdAt` descending."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-limit-flag-description",
+    "translation": "Maximum number of resources to return per page (1–100). The default value is 50. The maximum value is 100. The minimum value is 1."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-start-flag-description",
+    "translation": "Pagination cursor — the value of 'next' from the previous response. The maximum length is 512 characters. The minimum length is 1 character."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-env-flag-description",
+    "translation": "Filter discovery jobs by infrastructure environment. Allowable values are: classic, vpc."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-state-flag-description",
+    "translation": "Filter discovery jobs by current state. Allowable values are: pending, running, completed, failed, canceled."
+  },
+  {
+    "id": "backup-recovery-migration-discover-list-all-pages-flag-description",
+    "translation": "Invoke multiple requests to display all pages of the collection for discover-list."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-command-short-description",
+    "translation": "Get a discovery job."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-command-long-description",
+    "translation": "Returns the current state and summary counts of a discovery job."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-get-job-id-flag-description",
+    "translation": "Required. The unique ID of the discovery job (job-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-command-short-description",
+    "translation": "Cancel a discovery job."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-command-long-description",
+    "translation": "Cancels a pending or running discovery job. Already-registered hosts are not affected. Returns 409 if the job is already in a terminal state (`completed`, `failed`, or `canceled`)."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-brs-instance-flag-description",
+    "translation": "Required. The BRS service instance ID (UUID) or full service instance CRN. URL-encode the CRN. The maximum length is 512 characters. The minimum length is 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-migration-id-flag-description",
+    "translation": "Required. The migration project ID (uuid4 format). Length must be 36 characters."
+  },
+  {
+    "id": "backup-recovery-migration-discover-cancel-job-id-flag-description",
+    "translation": "Required. The unique ID of the discovery job (job-{uuid4} format). Length must be 40 characters."
+  },
+  {
+    "id": "version-global-flag",
+    "translation": "Version of the plug-in."
+  },
+  {
+    "id": "final-usage-line-help-menu",
+    "translation": "Use \"ibmcloud {{.COMMAND_PATH}} <command> --help\" for more information about a command."
+  },
+  {
+    "id": "show-help",
+    "translation": "Show help"
+  },
+  {
+    "id": "additional-commands-help-menu",
+    "translation": "Additional Commands"
+  },
+  {
+    "id": "name-header-help-menu",
+    "translation": "NAME"
+  },
+  {
+    "id": "usage-header-help-menu",
+    "translation": "USAGE"
+  },
+  {
+    "id": "version-header-help-menu",
+    "translation": "VERSION"
+  },
+  {
+    "id": "aliases-header-help-menu",
+    "translation": "ALIASES"
+  },
+  {
+    "id": "examples-header-help-menu",
+    "translation": "EXAMPLE"
+  },
+  {
+    "id": "commands-header-help-menu",
+    "translation": "COMMANDS"
+  },
+  {
+    "id": "options-header-help-menu",
+    "translation": "OPTIONS"
+  },
+  {
+    "id": "global-options-header-help-menu",
+    "translation": "GLOBAL OPTIONS"
+  },
+  {
+    "id": "additional-help-topics-header-help-menu",
+    "translation": "ADDITIONAL HELP TOPICS"
+  },
+  {
+    "id": "unregistered-command",
+    "translation": "'{{.COMMAND}}' is not a registered command. See 'ibmcloud {{.NAMESPACE}} help'."
+  },
+  {
+    "id": "suggestions",
+    "translation": "Similar commands:\n\t{{.SUGGESTIONS}}\n"
+  },
+  {
+    "id": "root-command-error",
+    "translation": "Error executing command"
+  },
+  {
+    "id": "missing-required-flags-error",
+    "translation": "required flag(s) {{.FLAGS}} not set"
+  },
+  {
+    "id": "missing-flags-argument-error",
+    "translation": "flag needs an argument: {{.FLAG}}"
+  },
+  {
+    "id": "unknown-shorthand-flag-error",
+    "translation": "unknown shorthand flag: {{.UNKNOWN_SHORTHAND}} in {{.GIVEN_SHORTHANDS}}"
+  },
+  {
+    "id": "unknown-flag-error",
+    "translation": "unknown flag: {{.FLAG}}"
+  },
+  {
+    "id": "response-processing-error",
+    "translation": "Request could not be made, or response could not be handled. See error info"
+  },
+  {
+    "id": "file-response-error",
+    "translation": "Error writing response to file '{{.FILENAME}}'"
+  },
+  {
+    "id": "output-file-confirmation",
+    "translation": "Output written to {{.FILENAME}}"
+  },
+  {
+    "id": "jmespath-compile-error",
+    "translation": "Error compiling the following JmesPath query: '{{.QUERY}}'"
+  },
+  {
+    "id": "jmespath-application-error",
+    "translation": "Error applying the JmesPath query to the result"
+  },
+  {
+    "id": "yaml-conversion-error",
+    "translation": "Error converting the result to YAML"
+  },
+  {
+    "id": "no-data-for-table",
+    "translation": "Nothing to show."
+  },
+  {
+    "id": "file-conversion-error",
+    "translation": "interface conversion: file argument is not io.ReadCloser"
+  },
+  {
+    "id": "file-reading-error",
+    "translation": "Error reading file '{{.FILENAME}}'"
+  },
+  {
+    "id": "json-conversion-error",
+    "translation": "Error converting response object to JSON"
+  },
+  {
+    "id": "no-service-response-error",
+    "translation": "No information was returned from the service"
+  },
+  {
+    "id": "empty-error-response-message",
+    "translation": "Service returned an error response without content. See error info"
+  },
+  {
+    "id": "no-credentials",
+    "translation": "No credentials provided."
+  },
+  {
+    "id": "output-global-flag-description",
+    "translation": "Choose an output format - can be 'json', 'yaml', 'tui', or 'table'."
+  },
+  {
+    "id": "jmes-query-global-flag-description",
+    "translation": "Provide a JMESPath query to customize output."
+  },
+  {
+    "id": "credentials-error",
+    "translation": "Could not authenticate the plug-in.\nYou must either log in with 'ibmcloud login', export credentials as environment variables, or store them in a credentials file.\nFor more information, see https://github.com/IBM/ibm-cloud-sdk-common/blob/main/README.md#define-configuration-properties.\nError"
+  },
+  {
+    "id": "config-error",
+    "translation": "Could not configure the plug-in"
+  },
+  {
+    "id": "prefetch-error",
+    "translation": "Failed to pre-fetch resource for If-Match header"
+  },
+  {
+    "id": "parsing-error",
+    "translation": "Error parsing flag '{{.FLAG_NAME}}' as '{{.TYPE}}'"
+  },
+  {
+    "id": "json-parsing-error",
+    "translation": "Error parsing JSON flag '{{.FLAG_NAME}}'"
+  },
+  {
+    "id": "file-opening-error",
+    "translation": "Error opening file '{{.FILENAME}}'"
+  },
+  {
+    "id": "file-closing-error",
+    "translation": "Error closing file '{{.FILENAME}}'"
+  },
+  {
+    "id": "log-file-creation-error",
+    "translation": "An error occurred when creating log file '{{.PATH}}':\n{{.ERROR}}\n\n"
+  },
+  {
+    "id": "operation-metadata-assertion-error",
+    "translation": "Error setting the operation metadata. Argument type must be `OperationMetadata` and not `{{.TYPE}}`."
+  },
+  {
+    "id": "jmespath-queries-assertion-error",
+    "translation": "Error setting the JMESPath queries. Argument type must be `JMESPathQueries` and not `{{.TYPE}}`."
+  },
+  {
+    "id": "confirm-delete",
+    "translation": "Are you sure you want to delete?"
+  },
+  {
+    "id": "confirmation-error",
+    "translation": "Could not resolve confirmation."
+  },
+  {
+    "id": "extraneous-json-field",
+    "translation": "There is an unsupported field in JSON flag '{{.FLAG_NAME}}': '{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "extraneous-json-fields",
+    "translation": "There are multiple unsupported fields in JSON flag '{{.FLAG_NAME}}': '{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "truncated-table",
+    "translation": "The original result has been truncated to avoid exceeding the width of the window. ({{.TRUNCATED_COLUMNS}} columns hidden)"
+  },
+  {
+    "id": "tui-app-error",
+    "translation": "An error occurred when running  the TUI view. "
+  },
+  {
+    "id": "tui-path",
+    "translation": "Path"
+  },
+  {
+    "id": "tui-up",
+    "translation": "move up"
+  },
+  {
+    "id": "tui-down",
+    "translation": "move down"
+  },
+  {
+    "id": "tui-left",
+    "translation": "move left"
+  },
+  {
+    "id": "tui-right",
+    "translation": "move right"
+  },
+  {
+    "id": "tui-pageup",
+    "translation": "move up by one page"
+  },
+  {
+    "id": "tui-pagedown",
+    "translation": "move down by one page"
+  },
+  {
+    "id": "tui-start",
+    "translation": "go to start"
+  },
+  {
+    "id": "tui-end",
+    "translation": "go to end"
+  },
+  {
+    "id": "tui-quit",
+    "translation": "quit"
+  },
+  {
+    "id": "tui-help",
+    "translation": "show help"
+  },
+  {
+    "id": "tui-select-cell",
+    "translation": "select cell"
+  },
+  {
+    "id": "tui-close",
+    "translation": "go back to the previous table"
+  },
+  {
+    "id": "tui-save-table-long",
+    "translation": "write the current table to a file (JSON)"
+  },
+  {
+    "id": "tui-pageup-key",
+    "translation": "page up"
+  },
+  {
+    "id": "tui-pagedown-key",
+    "translation": "page down"
+  },
+  {
+    "id": "tui-home-key",
+    "translation": "home"
+  },
+  {
+    "id": "tui-end-key",
+    "translation": "end"
+  },
+  {
+    "id": "tui-enter-key",
+    "translation": "enter"
+  },
+  {
+    "id": "tui-esc-key",
+    "translation": "esc"
+  },
+  {
+    "id": "tui-button-ok",
+    "translation": "OK"
+  },
+  {
+    "id": "tui-button-cancel",
+    "translation": "Cancel"
+  },
+  {
+    "id": "tui-button-quit",
+    "translation": "Quit"
+  },
+  {
+    "id": "tui-save-table-dialog-title",
+    "translation": "Save table"
+  },
+  {
+    "id": "tui-button-save",
+    "translation": "Save"
+  },
+  {
+    "id": "tui-exit-prompt",
+    "translation": "Do you want to quit the application?"
+  },
+  {
+    "id": "tui-help-dialog-title",
+    "translation": "Help"
+  },
+  {
+    "id": "tui-header-path",
+    "translation": "Path:"
+  },
+  {
+    "id": "tui-save-table-error",
+    "translation": "An error occurred when writing the table to the file '{{.PATH}}': {{.ERROR}}"
+  },
+  {
+    "id": "error-getting-query-param",
+    "translation": "Error retrieving the next page query parameter from the URL."
+  },
+  {
+    "id": "flag-validation-error-empty-string",
+    "translation": "The required {{.FLAG}} option must not be empty."
+  },
+  {
+    "id": "flag-validation-error-required-flag",
+    "translation": "The {{.FLAG}} option is required."
+  },
+  {
+    "id": "next-page-command-message",
+    "translation": "To retrieve the next page of results, run 'ibmcloud {{.ARGS}}'"
+  }
+]

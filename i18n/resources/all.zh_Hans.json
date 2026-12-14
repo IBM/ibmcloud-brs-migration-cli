@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "additional-commands-help-menu",
+    "translation": "其他命令"
+  },
+  {
+    "id": "additional-help-topics-header-help-menu",
+    "translation": "其他帮助主题"
+  },
+  {
+    "id": "aliases-header-help-menu",
+    "translation": "别名"
+  },
+  {
+    "id": "brs-migration-bad-url-error-message",
+    "translation": "无效的URL：请通过BRS_MIGRATION_URL环境变量或在凭据文件中设置基础URL。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-long-description",
+    "translation": "取消一个暂挂或正在运行的发现作业。 已注册的主机不会受到影响。 如果作业已处于终端状态（\"已完成\"、\"已失败\"或\"已取消“），系统将返回409。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-short-description",
+    "translation": "取消一个发现作业。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-job-id-flag-description",
+    "translation": "必需。 发现作业的唯一标识（作业-{uuid4}格式）。 最大长度为 100 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-create-command-long-description",
+    "translation": "启动一个一次性发现作业，该作业会查询IBM Cloud基础架构，以获取已指定环境（”classic“或”vpc“）中的计算和存储资源。立即返回一个”job_id“；通过轮询”GET /migrations/{migration_id}/discover/{job_id}“获取状态和汇总计数。 跨账户发现：提供指向IBM Cloud Secrets Manager密文的”credentials_crn“，该密文中包含目标账户标识和API密钥。 迁移服务使用服务到服务（S2S）信任机制在运行时检索机密；原始密钥绝不会被存储或返回。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-short-description",
+    "translation": "启动一个发现作业。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-flag-description",
+    "translation": "发现作业的计算类型筛选条件。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-types-flag-description",
+    "translation": "要包含的计算类型。 未包含所有类型。 允许的列表项包括：virtual_server、bare_metal。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-discover-create-credentials-crn-flag-description",
+    "translation": "IBM Secrets Manager密文的CRN，其中包含来源账户标识和API密钥。 通过S2S信任机制在运行时检索。 跨账户发现所必需。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-discover-create-env-flag-description",
+    "translation": "必需。 有待发现的基础架构环境。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-datacenters-flag-description",
+    "translation": "经典数据中心（例如：dal10、wdc07）。 仅限经典版。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-flag-description",
+    "translation": "发现作业的地点筛选条件。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-regions-flag-description",
+    "translation": "地区（例如：us-south、eu-gb）。 仅限VPC。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-zones-flag-description",
+    "translation": "所选区域内的分区（例如：us-south-1）。 仅限VPC。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-discover-create-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-flag-description",
+    "translation": "发现作业的存储类型筛选条件。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-types-flag-description",
+    "translation": "应包含的存储类型。 未包含所有类型。 允许的列表项包括：块、文件、san和本地。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-get-command-long-description",
+    "translation": "返回发现作业的当前状态和汇总计数。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-short-description",
+    "translation": "找一份发现作业。"
+  },
+  {
+    "id": "brs-migration-discover-get-job-id-flag-description",
+    "translation": "必需。 发现作业的唯一标识（作业-{uuid4}格式）。 最大长度为 100 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-discover-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-discover-group-long-description",
+    "translation": "用于发现资源的命令。"
+  },
+  {
+    "id": "brs-migration-discover-group-short-description",
+    "translation": "用于发现资源的命令。"
+  },
+  {
+    "id": "brs-migration-discover-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示discover-list集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-list-command-long-description",
+    "translation": "返回此迁移的所有发现作业，按”createdAt“降序排列。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-short-description",
+    "translation": "列出发现作业。"
+  },
+  {
+    "id": "brs-migration-discover-list-env-flag-description",
+    "translation": "按基础架构环境筛选发现作业。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-discover-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-discover-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-discover-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-discover-list-state-flag-description",
+    "translation": "按当前状态筛选发现作业。 允许的值为：暂挂、运行中、已完成、已失败、已取消。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-delete-command-long-description",
+    "translation": "将已注册的主机从迁移中删除。 如果该主机被某个活动工作负载已引用，则返回409。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-short-description",
+    "translation": "删除主机。"
+  },
+  {
+    "id": "brs-migration-host-delete-host-id-flag-description",
+    "translation": "必需。 迁移服务的主机标识（主机-{uuid4}格式）。 长度必须为41个字符。"
+  },
+  {
+    "id": "brs-migration-host-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-host-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-get-command-long-description",
+    "translation": "检索已注册主机的完整详细记录，包括实时基础设施的计算属性。"
+  },
+  {
+    "id": "brs-migration-host-get-command-short-description",
+    "translation": "获取主机。"
+  },
+  {
+    "id": "brs-migration-host-get-host-id-flag-description",
+    "translation": "必需。 迁移服务的主机标识（主机-{uuid4}格式）。 长度必须为41个字符。"
+  },
+  {
+    "id": "brs-migration-host-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-host-group-long-description",
+    "translation": "主机资源的命令。"
+  },
+  {
+    "id": "brs-migration-host-group-short-description",
+    "translation": "主机资源的命令。"
+  },
+  {
+    "id": "brs-migration-host-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示“host-list”集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-host-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-list-command-long-description",
+    "translation": "返回该迁移中所有已注册主机的分页列表。"
+  },
+  {
+    "id": "brs-migration-host-list-command-short-description",
+    "translation": "列出主机。"
+  },
+  {
+    "id": "brs-migration-host-list-env-flag-description",
+    "translation": "按基础架构环境筛选。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-host-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-host-list-migrated-flag-description",
+    "translation": "按迁移状态筛选。"
+  },
+  {
+    "id": "brs-migration-host-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-host-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-host-list-type-flag-description",
+    "translation": "按计算类型筛选。 允许的取值为：virtual_server、bare_metal。"
+  },
+  {
+    "id": "brs-migration-host-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-register-command-long-description",
+    "translation": "将计算主机注册到迁移项目中。 该服务通过查询底层IBM Cloud基础架构API来丰富记录内容。"
+  },
+  {
+    "id": "brs-migration-host-register-command-short-description",
+    "translation": "注册主机。"
+  },
+  {
+    "id": "brs-migration-host-register-datacenter-flag-description",
+    "translation": "典型的数据中心“蜗牛”。 当“env”为“classic”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-host-register-env-flag-description",
+    "translation": "必需。 该主机所属的基础设施环境。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-host-register-global-identifier-flag-description",
+    "translation": "必需。 主机的原始基础架构标识（经典数字ID或VPC UUID）。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-host-register-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-host-register-region-flag-description",
+    "translation": "VPC区域。 当“env”为“vpc”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-host-register-type-flag-description",
+    "translation": "必需。 无论主机是虚拟服务器实例还是裸机服务器。 允许的取值为：virtual_server、bare_metal。"
+  },
+  {
+    "id": "brs-migration-host-register-zone-flag-description",
+    "translation": "VPC区域。 当“env”为“vpc”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-host-status-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-status-command-long-description",
+    "translation": "直接从底层基础架构（经典型或VPC）获取主机的实时状态和资源详细信息。 计算字段会在调用时间从基础架构API刷新。 为了保持一致性，返回与\"GET /migrations/{migration_id}/hosts/{host_id}\"相同的\"主机”架构。"
+  },
+  {
+    "id": "brs-migration-host-status-command-short-description",
+    "translation": "获取主机的实时状态。"
+  },
+  {
+    "id": "brs-migration-host-status-host-id-flag-description",
+    "translation": "必需。 迁移服务的主机标识（主机-{uuid4}格式）。 长度必须为41个字符。"
+  },
+  {
+    "id": "brs-migration-host-status-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示列表集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-list-command-long-description",
+    "translation": "返回此账户下所有迁移项目的分页式列表。"
+  },
+  {
+    "id": "brs-migration-list-command-short-description",
+    "translation": "列出迁移操作。"
+  },
+  {
+    "id": "brs-migration-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-list-state-flag-description",
+    "translation": "按迁移状态筛选。 允许的值为：活动、已完成、已删除。"
+  },
+  {
+    "id": "brs-migration-long-description",
+    "translation": "IBM Cloud Backup和Recovery Migration API提供了一个RESTful接口，用于协调基于IBM Cloud Backup和Recovery（BRS）支持的Classic到VPC的基础架构迁移。\n\n所有请求都必须使用IBM Cloud提供的IAM不记名令牌进行身份验证，该令牌需包含在“授权标题”中（“Authorization: Bearer <iam-token>”）。\n."
+  },
+  {
+    "id": "brs-migration-migration-create-brs-crn-flag-description",
+    "translation": "必需。 支持此次迁移的IBM Cloud Backup和Recovery实例的CRN。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-create-command-long-description",
+    "translation": "创建一个新建的迁移项目。 所有主机、容量、工作负载和发现作业均属于此次迁移的范围。 返回已分配的“id”和“crn”。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-short-description",
+    "translation": "创建一个迁移。"
+  },
+  {
+    "id": "brs-migration-migration-create-description-flag-description",
+    "translation": "此迁移的可选且易于理解的说明。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-migration-create-name-flag-description",
+    "translation": "必需。 此迁移项目易于理解的的名称。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-long-description",
+    "translation": "永久删除一个迁移项目及其所有子资源。 如果任何子工作负载有正在运行的实例，则返回409。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-short-description",
+    "translation": "删除一个迁移。"
+  },
+  {
+    "id": "brs-migration-migration-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-get-command-long-description",
+    "translation": "返回迁移项目的完整详细记录。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-short-description",
+    "translation": "获取迁移项目。"
+  },
+  {
+    "id": "brs-migration-migration-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-migration-group-long-description",
+    "translation": "迁移资源的命令。"
+  },
+  {
+    "id": "brs-migration-migration-group-short-description",
+    "translation": "迁移资源的命令。"
+  },
+  {
+    "id": "brs-migration-migration-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示migration-list集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-list-command-long-description",
+    "translation": "返回此账户下所有迁移项目的分页式列表。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-short-description",
+    "translation": "列出迁移操作。"
+  },
+  {
+    "id": "brs-migration-migration-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-migration-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-migration-list-state-flag-description",
+    "translation": "按迁移状态筛选。 允许的值为：活动、已完成、已删除。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-update-command-long-description",
+    "translation": "更新迁移项目的“名称”或“说明”。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-short-description",
+    "translation": "更新迁移项目。"
+  },
+  {
+    "id": "brs-migration-migration-update-description-flag-description",
+    "translation": "迁移项目的新说明。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-migration-update-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-migration-update-name-flag-description",
+    "translation": "迁移项目的新名称。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-short-description",
+    "translation": "管理IBM Cloud Backup和恢复迁移API。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-long-description",
+    "translation": "从迁移中删除一个已注册的容量。 如果该容量被活动工作负载引用，则返回409。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-short-description",
+    "translation": "删除卷。"
+  },
+  {
+    "id": "brs-migration-volume-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-delete-volume-id-flag-description",
+    "translation": "必需。 迁移服务容量标识（vol-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-get-command-long-description",
+    "translation": "检索已注册容量的完整详细记录，包括当前的基础架构存储属性。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-short-description",
+    "translation": "获取容量。"
+  },
+  {
+    "id": "brs-migration-volume-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-get-volume-id-flag-description",
+    "translation": "必需。 迁移服务容量标识（vol-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-group-long-description",
+    "translation": "容量资源的命令。"
+  },
+  {
+    "id": "brs-migration-volume-group-short-description",
+    "translation": "容量资源的命令。"
+  },
+  {
+    "id": "brs-migration-volume-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示“容量列表”集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-list-command-long-description",
+    "translation": "返回此迁移中所有已注册容量的分页式列表。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-short-description",
+    "translation": "列出容量。"
+  },
+  {
+    "id": "brs-migration-volume-list-env-flag-description",
+    "translation": "按基础架构环境筛选。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-volume-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-volume-list-migrated-flag-description",
+    "translation": "按迁移状态筛选。"
+  },
+  {
+    "id": "brs-migration-volume-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-volume-list-storage-type-flag-description",
+    "translation": "按存储类型筛选。 允许的值包括：块、文件、san、本地。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-register-command-long-description",
+    "translation": "将存储容量注册到迁移项目中。 该服务通过查询底层IBM Cloud基础架构API来丰富记录内容。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-short-description",
+    "translation": "注册一个容量。"
+  },
+  {
+    "id": "brs-migration-volume-register-datacenter-flag-description",
+    "translation": "典型的数据中心“蜗牛”。 当“env”为“classic”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-volume-register-env-flag-description",
+    "translation": "必需。 本容量所属的基础设施环境。 允许的取值为：classic、vpc。"
+  },
+  {
+    "id": "brs-migration-volume-register-global-identifier-flag-description",
+    "translation": "必需。 原始基础架构容量标识（经典数值字符串或VPC UUID）。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-volume-register-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-register-region-flag-description",
+    "translation": "VPC区域。 当“env”为“vpc”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-volume-register-storage-type-flag-description",
+    "translation": "必需。 容量的存储类型。 允许的值包括：块、文件、san、本地。"
+  },
+  {
+    "id": "brs-migration-volume-register-zone-flag-description",
+    "translation": "VPC区域。 当“env”为“vpc”时，此为必填项。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-update-command-long-description",
+    "translation": "替换已注册容量上的“host_attachments”数组。 必须提供完整的替换数组 - 这不是合并补丁。 使用空数组来清除所有附件。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-short-description",
+    "translation": "更新容量的主机附件。"
+  },
+  {
+    "id": "brs-migration-volume-update-host-attachments-flag-description",
+    "translation": "必需。 HostAttachment记录的完整替换数组。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-volume-update-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-volume-update-volume-id-flag-description",
+    "translation": "必需。 迁移服务容量标识（vol-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-create-command-long-description",
+    "translation": "创建一个新的迁移工作负载。 工作负载将源主机、一个或多个数据负载以及可选的调度规则组合成一个受管理的迁移单元。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-short-description",
+    "translation": "创建一个工作负载。"
+  },
+  {
+    "id": "brs-migration-workload-create-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-create-name-flag-description",
+    "translation": "工作负载的可选、易于理解的名称。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-create-payloads-flag-description",
+    "translation": "必需。 一个或多个带有数据规范的源到目标主机对应。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-long-description",
+    "translation": "从迁移服务中永久删除工作负载记录及其所有相关历史记录（元数据清理）。 如果该工作负载具有活动的计划，服务器还会释放为其分配的BRS资源：\n- 删除BRS保护组；\n- 删除BRS保护策略；\n- 将源主机从BRS中注销；\n- 删除每个主机的BRS连接；\n- 移除与此工作负载关联的所有已存储备份快照。此操作**绝不会**删除源云资源（经典 VSI、VPC VSI、容量）。 在删除工作负载记录之前，请使用“POST /migrations/{migration_id}/workloads/{workload_id}/complete”将主机和容量标记为已迁移。 如果当前有运行任务正在进行（“state: running”），系统将返回409。请先取消当前的运行任务，或等待其完成。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-short-description",
+    "translation": "删除一个工作负载。"
+  },
+  {
+    "id": "brs-migration-workload-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-delete-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-get-command-long-description",
+    "translation": "返回迁移工作负载的完整状态，包括调度、有效内容列表以及上次运行汇总。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-short-description",
+    "translation": "获取工作负载。"
+  },
+  {
+    "id": "brs-migration-workload-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-get-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-group-long-description",
+    "translation": "工作负载资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-group-short-description",
+    "translation": "工作负载资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示workload-history-list集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-long-description",
+    "translation": "返回指定工作负载下所有已完成和正在进行的运行时间顺序排列表，其中包括状态转换和错误消息。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-short-description",
+    "translation": "获取工作负载执行历史记录。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示“workload-list”集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-list-command-long-description",
+    "translation": "返回该迁移中所有迁移工作负载的分页式列表。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-short-description",
+    "translation": "列出工作负载。"
+  },
+  {
+    "id": "brs-migration-workload-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-workload-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-long-description",
+    "translation": "指示迁移已完成，并触发以下操作顺序：\n1. **标记为已迁移** — 在所有源主机以及该工作负载的有效内容所引用的源容量上设置“migrated: true”。\n2. **BRS清除** — 拆除为该工作负载配置的所有BRS可计费资源（保护组、保护策略、BRS连接、备份快照、已存储的恢复点）。\n3. **源资源删除**（需主动启用）— 当“deleteSourceResources”设置为“true”时，服务将发出IBM Cloud API调用，以删除原始源VSI/BM及其已附加的容量。 默认值为\n“false”。此操作不可逆 - 请与谨慎使用。\n\n工作负载将在成功后转换为\"state: completed\"状态。 调用\"GET /migrations/{migration_id}/workloads/{workload_id}\"接口以确认转换；操作完成后，响应中将包含\"completedAt\"。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-short-description",
+    "translation": "将一项工作负载标记为已完成。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-delete-source-resources-flag-description",
+    "translation": "当值为“true”时，在BRS清除完成后永久删除原始源基础架构资源。 不可逆的。 缺省值为 false。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-long-description",
+    "translation": "向工作负载添加一个数据-有效内容对应。 有效内容定义了一个源容量，以及该源容量应如何被复制到目的地。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-short-description",
+    "translation": "向工作负载添加有效内容对应。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-data-specs-flag-description",
+    "translation": "必需。 此有效内容的一个或多个数据规范。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-destination-host-id-flag-description",
+    "translation": "必需。 目标主机的迁移服务标识。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-source-host-id-flag-description",
+    "translation": "必需。 源主机的迁移服务标识。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-long-description",
+    "translation": "从工作负载中移除一个有效内容对应。 该工作负载不得有正在运行的实例引用此有效内容。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-short-description",
+    "translation": "删除工作负载有效内容。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-payload-id-flag-description",
+    "translation": "必需。 迁移服务有效内容标识（pl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-long-description",
+    "translation": "与WorkloadPayload资源相关的命令。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-short-description",
+    "translation": "与WorkloadPayload资源相关的命令。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示“workload-payload-list”集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-long-description",
+    "translation": "返回针对指定工作负载注册的所有数据-有效内容对应。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-short-description",
+    "translation": "列出工作负载的有效内容。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-long-description",
+    "translation": "取消已接受或正在运行的工作负载运行。 将运行状态切换为“取消中”。如果运行状态已处于取消中或处于终端状态，则返回409。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-short-description",
+    "translation": "取消工作负载运行。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-run-id-flag-description",
+    "translation": "必需。 迁移服务的运行标识（run-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-backup-type-flag-description",
+    "translation": "必需。 要执行的备份类型。 默认值为增量。 允许的值为：完整、增量。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-long-description",
+    "translation": "立即将工作负载排入队列，绕过其配置的计划。 服务器接受请求并返回一个运行标识。 如果系统繁忙，实际运行可能会在稍后开始。 通过“获取 /migrations/{migration_id}/workloads/{workload_id}/runs/{run_id}”轮询状态。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-short-description",
+    "translation": "为工作负载触发按需运行。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-long-description",
+    "translation": "返回特定工作负载运行的当前状态和元数据。 在触发按需运行后，可以使用此方法来轮询状态。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-short-description",
+    "translation": "获取单次运行。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-run-id-flag-description",
+    "translation": "必需。 迁移服务的运行标识（run-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-long-description",
+    "translation": "针对WorkloadRun资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-short-description",
+    "translation": "针对WorkloadRun资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-all-pages-flag-description",
+    "translation": "调用多个请求以显示“workload-run-list”集合的所有页面。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-long-description",
+    "translation": "返回给定工作负载的所有运行（已调度和按需运行）的历史记录，并按“startedAt”降序排列。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-short-description",
+    "translation": "列出工作负载的运行记录。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-limit-flag-description",
+    "translation": "每页返回的资源最大数量（1–100）。 缺省值为 50。 最大值为 100。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-run-type-flag-description",
+    "translation": "按运行类型（已调度或按需）筛选。 允许的取值为：已调度、按需。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-start-flag-description",
+    "translation": "分页光标 - 来自上一条响应的“next”值。 最大长度为 512 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-status-flag-description",
+    "translation": "按运行状态筛选。 允许的列表项包括：已接受、正在运行、正在取消、已取消、成功、失败。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-long-description",
+    "translation": "从工作负载中删除复制调度，将其恢复到“已创建”状态。 任何正在进行的运行均可继续完成。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-short-description",
+    "translation": "从工作负载中删除调度。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-long-description",
+    "translation": "返回指定工作负载的当前备份和复制调度。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-short-description",
+    "translation": "获取工作负载的调度。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-long-description",
+    "translation": "WorkloadSchedule资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-short-description",
+    "translation": "WorkloadSchedule资源的命令。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-flag-description",
+    "translation": "指定保护策略的备份调度和保留策略期。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-log-flag-description",
+    "translation": "指定数据库工作负载的日志备份调度设置。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-regular-flag-description",
+    "translation": "指定增量和完整备份调度设置及其保留期。 当提供“增量”或“完整”时，必须同时提供“保留”期 - 如果存在调度但没有“保留”期，BRS API将返回400。 如果未提供任何调度，该服务将自动应用默认的每日增量计划，并设置30天的保留期。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-blackout-window-flag-description",
+    "translation": "必需。 列出在此期间不会启动新运行任务的时段。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-long-description",
+    "translation": "为工作负载创建或完全替换复制调度。 如果工作负载处于“已创建”状态，则会触发异步迁移设置。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-short-description",
+    "translation": "设置或替换工作负载的调度。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-description-flag-description",
+    "translation": "调度的可选说明。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-extended-retention-flag-description",
+    "translation": "必需。 在常规保留期基础上额外应用的保留策略。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。 最大长度为 1000 项。 最小长度为 0 项。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-migration-id-flag-description",
+    "translation": "必需。 迁移项目标识（mgr-{uuid4}格式）。 长度必须为40个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-name-flag-description",
+    "translation": "调度/保护策略易于理解的名称。 最大长度为 1024 个字符。 最小长度为 1 个字符。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-flag-description",
+    "translation": "控制已失败运行的重试方式。 它应为 JSON 字符串或以 @ 为前缀的 JSON 文件路径。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retries-flag-description",
+    "translation": "在将运行标记为失败之前，允许的重试次数。 最大值为 10。 最小值为 0。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retry-interval-mins-flag-description",
+    "translation": "重试尝试之间的等待时间（以分钟为单位）。 最大值为1440。 最小值为 1。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-workload-id-flag-description",
+    "translation": "必需。 迁移服务的工作负载标识（wl-{uuid4}格式）。 长度必须为39个字符。"
+  },
+  {
+    "id": "commands-header-help-menu",
+    "translation": "命令"
+  },
+  {
+    "id": "config-command-long-description",
+    "translation": "用于控制/查看全局选项的持久配置的命令。"
+  },
+  {
+    "id": "config-command-short-description",
+    "translation": "控制持久配置。"
+  },
+  {
+    "id": "config-error",
+    "translation": "无法配置插件"
+  },
+  {
+    "id": "config-get-command-long-description",
+    "translation": "获取特定选项的当前设置值。"
+  },
+  {
+    "id": "config-get-command-short-description",
+    "translation": "打印选项的当前设置的配置值。"
+  },
+  {
+    "id": "config-get-subcommand-long-description",
+    "translation": "获取“{{.NAME}}”选项的当前设置值。"
+  },
+  {
+    "id": "config-get-subcommand-read-error",
+    "translation": "读取值时出错。"
+  },
+  {
+    "id": "config-get-subcommand-short-description",
+    "translation": "打印当前为“{{.NAME}}”设置的值"
+  },
+  {
+    "id": "config-list-command-long-description",
+    "translation": "列出当前设置的所有配置值。"
+  },
+  {
+    "id": "config-list-command-short-description",
+    "translation": "打印当前设置的配置值。"
+  },
+  {
+    "id": "config-list-read-error",
+    "translation": "读取“{{.NAME}}”出错：将不会显示。"
+  },
+  {
+    "id": "config-set-command-long-description",
+    "translation": "为特定选项设置新的配置值。"
+  },
+  {
+    "id": "config-set-command-short-description",
+    "translation": "设置选项的配置值。"
+  },
+  {
+    "id": "config-set-subcommand-long-description",
+    "translation": "为“{{.NAME}}”选项设置新值。"
+  },
+  {
+    "id": "config-set-subcommand-short-description",
+    "translation": "为“{{.NAME}}”设置值"
+  },
+  {
+    "id": "config-subcommand-no-value-set",
+    "translation": "未设置任何值。 使用“set”命令来设置值。"
+  },
+  {
+    "id": "config-subcommand-set-error",
+    "translation": "设置配置值时出错。"
+  },
+  {
+    "id": "config-subcommand-unset-error",
+    "translation": "取消设置配置值时出错。"
+  },
+  {
+    "id": "config-unset-command-long-description",
+    "translation": "取消设置特定选项的当前设置值。"
+  },
+  {
+    "id": "config-unset-command-short-description",
+    "translation": "取消设置选项的配置值。"
+  },
+  {
+    "id": "config-unset-subcommand-long-description",
+    "translation": "取消设置“{{.NAME}}”选项的当前设置值。"
+  },
+  {
+    "id": "config-unset-subcommand-short-description",
+    "translation": "取消设置“{{.NAME}}”的值"
+  },
+  {
+    "id": "confirm-delete",
+    "translation": "是否确定要删除？"
+  },
+  {
+    "id": "confirmation-error",
+    "translation": "无法解析确认。"
+  },
+  {
+    "id": "credentials-error",
+    "translation": "无法认证插件。\n您必须使用“ibmcloud login”登录，将凭证导出为环境变量，或者将其存储在凭证文件中。\n有关更多信息，请参阅 https://github.com/IBM/ibm-cloud-sdk-common/blob/main/README.md#define-configuration-properties。\n错误"
+  },
+  {
+    "id": "empty-error-response-message",
+    "translation": "服务返回了无内容的错误响应。 请参阅错误信息"
+  },
+  {
+    "id": "error-getting-query-param",
+    "translation": "从 URL 检索下一个页面查询参数时出错。"
+  },
+  {
+    "id": "examples-header-help-menu",
+    "translation": "示例"
+  },
+  {
+    "id": "extraneous-json-field",
+    "translation": "JSON 标志“{{.FLAG_NAME}}”中存在不受支持的字段：“{{.FIELD_PATH}}”"
+  },
+  {
+    "id": "extraneous-json-fields",
+    "translation": "JSON 标志“{{.FLAG_NAME}}”中存在多个不受支持的字段：“{{.FIELD_PATH}}”"
+  },
+  {
+    "id": "file-closing-error",
+    "translation": "关闭文件“{{.FILENAME}}”时出错"
+  },
+  {
+    "id": "file-conversion-error",
+    "translation": "接口转换：文件自变量不是 io.ReadCloser"
+  },
+  {
+    "id": "file-opening-error",
+    "translation": "打开文件“{{.FILENAME}}”时出错"
+  },
+  {
+    "id": "file-reading-error",
+    "translation": "读取文件“{{.FILENAME}}”时出错"
+  },
+  {
+    "id": "file-response-error",
+    "translation": "将响应写入文件“{{.FILENAME}}”时出错"
+  },
+  {
+    "id": "final-usage-line-help-menu",
+    "translation": "使用“ibmcloud {{.COMMAND_PATH}} <command> --help”获取有关命令的更多信息。"
+  },
+  {
+    "id": "flag-validation-error-empty-string",
+    "translation": "所需的 {{.FLAG}} 选项不能为空。"
+  },
+  {
+    "id": "flag-validation-error-required-flag",
+    "translation": "{{.FLAG}} 选项是必需的。"
+  },
+  {
+    "id": "force-flag-description",
+    "translation": "强制执行该操作，无需确认。"
+  },
+  {
+    "id": "global-options-header-help-menu",
+    "translation": "全局选项"
+  },
+  {
+    "id": "jmes-query-global-flag-description",
+    "translation": "提供 JMESPath 查询以定制输出。"
+  },
+  {
+    "id": "jmespath-application-error",
+    "translation": "对结果应用 JmesPath 查询时出错"
+  },
+  {
+    "id": "jmespath-compile-error",
+    "translation": "编译以下 JmesPath 查询时出错：“{{.QUERY}}”"
+  },
+  {
+    "id": "jmespath-queries-assertion-error",
+    "translation": "设置 JMESPath 查询出错。 参数类型必须是“JMESPathQueries”，而非“{{.TYPE}}”。"
+  },
+  {
+    "id": "json-conversion-error",
+    "translation": "将响应对象转换为 JSON 时出错"
+  },
+  {
+    "id": "json-parsing-error",
+    "translation": "解析 JSON 标志“{{.FLAG_NAME}}”时出错"
+  },
+  {
+    "id": "log-file-creation-error",
+    "translation": "创建日志文件“{{.PATH}}”时发生错误：\n{{.ERROR}}\n\n"
+  },
+  {
+    "id": "missing-flags-argument-error",
+    "translation": "标志需要参数：{{.FLAG}}"
+  },
+  {
+    "id": "missing-required-flags-error",
+    "translation": "未设置必需标志 {{.FLAGS}}"
+  },
+  {
+    "id": "mutually-exclusive-fields",
+    "translation": "该{{.FLAG_NAME}}选项与其可单独设置的子字段选项是互斥的。"
+  },
+  {
+    "id": "name-header-help-menu",
+    "translation": "名称"
+  },
+  {
+    "id": "next-page-command-message",
+    "translation": "要检索下一页结果，请运行“ibmcloud {{.ARGS}}”"
+  },
+  {
+    "id": "no-credentials",
+    "translation": "未提供任何凭证。"
+  },
+  {
+    "id": "no-data-for-table",
+    "translation": "没有任何要显示的内容。"
+  },
+  {
+    "id": "no-service-response-error",
+    "translation": "未从该服务返回任何信息"
+  },
+  {
+    "id": "operation-metadata-assertion-error",
+    "translation": "操作元数据设置错误。 参数类型必须是“OperationMetadata”，而非“{{.TYPE}}”。"
+  },
+  {
+    "id": "options-header-help-menu",
+    "translation": "选项"
+  },
+  {
+    "id": "output-file-confirmation",
+    "translation": "输出已写入 {{.FILENAME}}"
+  },
+  {
+    "id": "output-global-flag-description",
+    "translation": "选择输出格式 - 可以是“json”、“yaml”、“tui”或“table”。"
+  },
+  {
+    "id": "parsing-error",
+    "translation": "将标志“{{.FLAG_NAME}}”解析为“{{.TYPE}}”时出错"
+  },
+  {
+    "id": "prefetch-error",
+    "translation": "无法为 If-Match 标头预取资源"
+  },
+  {
+    "id": "quiet-global-flag-description",
+    "translation": "禁用详细消息。"
+  },
+  {
+    "id": "response-processing-error",
+    "translation": "无法生成请求，或无法处理响应。 请参阅错误信息"
+  },
+  {
+    "id": "root-command-error",
+    "translation": "执行命令时出错"
+  },
+  {
+    "id": "service-url-global-flag-description",
+    "translation": "提供 API 的基本端点 URL 。"
+  },
+  {
+    "id": "show-help",
+    "translation": "显示帮助"
+  },
+  {
+    "id": "suggestions",
+    "translation": "类似的命令：\n{{.SUGGESTIONS}}\n"
+  },
+  {
+    "id": "truncated-table",
+    "translation": "已截断原始结果，以避免超出窗口的宽度。（{{.TRUNCATED_COLUMNS}} 列已隐藏）"
+  },
+  {
+    "id": "tui-app-error",
+    "translation": "运行 TUI 视图时发生错误。 "
+  },
+  {
+    "id": "tui-button-cancel",
+    "translation": "取消"
+  },
+  {
+    "id": "tui-button-ok",
+    "translation": "确定"
+  },
+  {
+    "id": "tui-button-quit",
+    "translation": "退出"
+  },
+  {
+    "id": "tui-button-save",
+    "translation": "保存"
+  },
+  {
+    "id": "tui-close",
+    "translation": "返回到上一表格"
+  },
+  {
+    "id": "tui-down",
+    "translation": "下移"
+  },
+  {
+    "id": "tui-end",
+    "translation": "转至末尾"
+  },
+  {
+    "id": "tui-end-key",
+    "translation": "end"
+  },
+  {
+    "id": "tui-enter-key",
+    "translation": "输入"
+  },
+  {
+    "id": "tui-esc-key",
+    "translation": "esc"
+  },
+  {
+    "id": "tui-exit-prompt",
+    "translation": "要退出应用程序吗？"
+  },
+  {
+    "id": "tui-header-path",
+    "translation": "路径："
+  },
+  {
+    "id": "tui-help",
+    "translation": "显示帮助"
+  },
+  {
+    "id": "tui-help-dialog-title",
+    "translation": "帮助"
+  },
+  {
+    "id": "tui-home-key",
+    "translation": "主页"
+  },
+  {
+    "id": "tui-left",
+    "translation": "左移"
+  },
+  {
+    "id": "tui-pagedown",
+    "translation": "下移一个页面"
+  },
+  {
+    "id": "tui-pagedown-key",
+    "translation": "向下翻页"
+  },
+  {
+    "id": "tui-pageup",
+    "translation": "上移一个页面"
+  },
+  {
+    "id": "tui-pageup-key",
+    "translation": "向上翻页"
+  },
+  {
+    "id": "tui-path",
+    "translation": "路径"
+  },
+  {
+    "id": "tui-quit",
+    "translation": "退出"
+  },
+  {
+    "id": "tui-right",
+    "translation": "右移"
+  },
+  {
+    "id": "tui-save-table-dialog-title",
+    "translation": "保存表"
+  },
+  {
+    "id": "tui-save-table-error",
+    "translation": "将表写入文件“{{.PATH}}”时发生错误：{{.ERROR}}"
+  },
+  {
+    "id": "tui-save-table-long",
+    "translation": "将当前表写入文件 (JSON)"
+  },
+  {
+    "id": "tui-select-cell",
+    "translation": "选择单元格"
+  },
+  {
+    "id": "tui-start",
+    "translation": "转至开始"
+  },
+  {
+    "id": "tui-up",
+    "translation": "上移"
+  },
+  {
+    "id": "unknown-flag-error",
+    "translation": "未知标志：{{.FLAG}}"
+  },
+  {
+    "id": "unknown-shorthand-flag-error",
+    "translation": "{{.GIVEN_SHORTHANDS}} 中存在未知的速记标志：{{.UNKNOWN_SHORTHAND}}"
+  },
+  {
+    "id": "unregistered-command",
+    "translation": "“{{.COMMAND}}”不是注册命令。 请参阅 \"ibmcloud {{.NAMESPACE}} help\"。"
+  },
+  {
+    "id": "usage-header-help-menu",
+    "translation": "用法"
+  },
+  {
+    "id": "version-global-flag",
+    "translation": "插件的版本。"
+  },
+  {
+    "id": "version-header-help-menu",
+    "translation": "版本"
+  },
+  {
+    "id": "yaml-conversion-error",
+    "translation": "将结果转换为 YAML 时出错"
+  }
+]

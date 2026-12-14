@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "additional-commands-help-menu",
+    "translation": "追加コマンド"
+  },
+  {
+    "id": "additional-help-topics-header-help-menu",
+    "translation": "追加ヘルプ・トピック"
+  },
+  {
+    "id": "aliases-header-help-menu",
+    "translation": "別名"
+  },
+  {
+    "id": "brs-migration-bad-url-error-message",
+    "translation": "URL が無効です：BRS_MIGRATION_URL 環境変数、または資格情報ファイル内のキーを使用して、ベースURL を設定してください。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-long-description",
+    "translation": "保留中または実行中のディスカバリー・ジョブをキャンセルします。 すでに登録済みのホストには影響はありません。 ジョブがすでに終端状態（`completed`、`failed`、または `canceled`）にある場合、409を返します。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-short-description",
+    "translation": "ディスカバリー・ジョブをキャンセルする。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-job-id-flag-description",
+    "translation": "必須。 ディスカバリー・ジョブの固有ID（job-{uuid4} 形式）。 最大長は 100 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-discover-cancel-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-create-command-long-description",
+    "translation": "指定された環境（`classic` または `vpc`）において、 IBM Cloud インフラストラクチャーに対してコンピュート・リソースおよびストレージ・リソースの照会を行う、1回限りのディスカバリー・ジョブを開始します。直ちに `job_id` を返します。ステータスや集計結果を確認するには、`GET /migrations/{migration_id}/discover/{job_id}` をポーリングしてください。 アカウント間の情報取得：対象アカウントのIDとAPI鍵が格納された IBM Cloud Secrets Manager のシークレットを指す`credentials_crn`を指定してください。 マイグレーション・サービスは、実行時にシークレットを取得するために、サービス間（ S2S ）の信頼関係を利用しています。生の鍵は一切保存も返却もされません。"
+  },
+  {
+    "id": "brs-migration-discover-create-command-short-description",
+    "translation": "ディスカバリー・ジョブを開始します。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-flag-description",
+    "translation": "ディスカバリー・ジョブのコンピュート・タイプ・フィルター。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-discover-create-compute-types-flag-description",
+    "translation": "含めるコンピュート・タイプ。 すべてのタイプを含めないようにします。 許可されるリスト項目は、virtual_server、bare_metal です。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-discover-create-credentials-crn-flag-description",
+    "translation": "ソース・アカウントIDとAPI鍵を保持しているIBM Secrets Manager秘密のCRN。 S2S の信頼関係を通じて、実行時に取得されます。 アカウント間のディスカバリーに必要です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-discover-create-env-flag-description",
+    "translation": "必須。 ディスカバーのためのインフラストラクチャー環境。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-datacenters-flag-description",
+    "translation": "クラシックなデータセンター（例：dal10、wdc07）。 クラシックのみ。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-flag-description",
+    "translation": "ディスカバリー・ジョブのロケーション・フィルター。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-regions-flag-description",
+    "translation": "地域（例：us-south、eu-gb）。 VPC限定。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-discover-create-location-zones-flag-description",
+    "translation": "選択された地域内のゾーン（例： us-south-1 ）。 VPC限定。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-discover-create-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-flag-description",
+    "translation": "ディスカバリー・ジョブ用のストレージ・タイプ・フィルター。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-discover-create-storage-types-flag-description",
+    "translation": "含めるストレージの種類。 すべてのタイプを含めないようにします。 許可されるリスト項目は、block、file、san、local です。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-get-command-long-description",
+    "translation": "ディスカバリー・ジョブの現在の状態と集計数を返します。"
+  },
+  {
+    "id": "brs-migration-discover-get-command-short-description",
+    "translation": "ディスカバリー・ジョブを取得する。"
+  },
+  {
+    "id": "brs-migration-discover-get-job-id-flag-description",
+    "translation": "必須。 ディスカバリー・ジョブの固有ID（job-{uuid4} 形式）。 最大長は 100 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-discover-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-discover-group-long-description",
+    "translation": "ディスカバー・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-discover-group-short-description",
+    "translation": "ディスカバー・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-discover-list-all-pages-flag-description",
+    "translation": "discover-listのコレクション内のすべてのページを表示するには、複数のリクエストを実行してください。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-list-command-long-description",
+    "translation": "このマイグレーションに関連するすべてのディスカバリー・ジョブを、`createdAt` の値に基づいて降順で返します。"
+  },
+  {
+    "id": "brs-migration-discover-list-command-short-description",
+    "translation": "ディスカバリー・ジョブの一覧を表示する。"
+  },
+  {
+    "id": "brs-migration-discover-list-env-flag-description",
+    "translation": "インフラストラクチャー環境別にディスカバリー・ジョブをフィルタリングします。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-discover-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-discover-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-discover-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-discover-list-state-flag-description",
+    "translation": "現在のステータスでディスカバリー・ジョブをフィルタリングします。 許容される値は、pending、running、completed、failed、canceledです。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-delete-command-long-description",
+    "translation": "登録済みのホストをマイグレーションから削除します。 ホストがアクティブなワークロードによって参照されている場合、409を返します。"
+  },
+  {
+    "id": "brs-migration-host-delete-command-short-description",
+    "translation": "ホストを削除します。"
+  },
+  {
+    "id": "brs-migration-host-delete-host-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのホストID（host-{uuid4}形式）。 文字数は41文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-host-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-host-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-get-command-long-description",
+    "translation": "登録済みホストの詳細レコード全体を取得します。これには、稼働中のインフラストラクチャーに関するコンピュート属性が含まれます。"
+  },
+  {
+    "id": "brs-migration-host-get-command-short-description",
+    "translation": "ホストを所得する。"
+  },
+  {
+    "id": "brs-migration-host-get-host-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのホストID（host-{uuid4}形式）。 文字数は41文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-host-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-host-group-long-description",
+    "translation": "ホスト・リソースのコマンド。"
+  },
+  {
+    "id": "brs-migration-host-group-short-description",
+    "translation": "ホスト・リソースのコマンド。"
+  },
+  {
+    "id": "brs-migration-host-list-all-pages-flag-description",
+    "translation": "host-list のコレクションのすべてのページを表示するために、複数のリクエストを呼び出します。"
+  },
+  {
+    "id": "brs-migration-host-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-list-command-long-description",
+    "translation": "このマイグレーションに登録されているすべてのホストのリストを、ページ分けして返します。"
+  },
+  {
+    "id": "brs-migration-host-list-command-short-description",
+    "translation": "ホストの一覧を表示します。"
+  },
+  {
+    "id": "brs-migration-host-list-env-flag-description",
+    "translation": "インフラストラクチャー環境でフィルターする。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-host-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-host-list-migrated-flag-description",
+    "translation": "マイグレーション状況でフィルターする。"
+  },
+  {
+    "id": "brs-migration-host-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-host-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-host-list-type-flag-description",
+    "translation": "コンピュート・タイプでフィルターする。 許容される値は、virtual_server、bare_metalです。"
+  },
+  {
+    "id": "brs-migration-host-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-register-command-long-description",
+    "translation": "マイグレーション・プロジェクトにコンピュート・ホストを登録します。 このサービスは、基盤となる IBM Cloud インフラストラクチャーAPIにクエリーを実行し、記録を充実させます。"
+  },
+  {
+    "id": "brs-migration-host-register-command-short-description",
+    "translation": "ホストを登録する。"
+  },
+  {
+    "id": "brs-migration-host-register-datacenter-flag-description",
+    "translation": "クラシックなデータセンターのスラッグ。 「env」が「classic」の場合に必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-host-register-env-flag-description",
+    "translation": "必須。 このホストが所属するインフラストラクチャー環境。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-host-register-global-identifier-flag-description",
+    "translation": "必須。 ホストの生インフラストラクチャーID（クラシックな数値IDまたはVPC UUID）。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-host-register-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-host-register-region-flag-description",
+    "translation": "VPCリージョン。 「env」が「vpc」の場合は必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-host-register-type-flag-description",
+    "translation": "必須。 ホストが仮想サーバー・インスタンスかベアメタル・サーバーか。 許容される値は、virtual_server、bare_metalです。"
+  },
+  {
+    "id": "brs-migration-host-register-zone-flag-description",
+    "translation": "VPCゾーン。 「env」が「vpc」の場合は必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-host-status-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-status-command-long-description",
+    "translation": "ホストのリアルタイムの状態およびリソースの詳細を、基盤となるインフラストラクチャー（Classic または VPC）から直接取得します。 コンピュート・フィールドは、呼び出し時にインフラストラクチャーAPIによって更新されます。 一貫性を保つため、`GET /migrations/{migration_id}/hosts/{host_id}` と同じ `Host` スキーマを返します。"
+  },
+  {
+    "id": "brs-migration-host-status-command-short-description",
+    "translation": "ホストのライブ・ステータスを取得します。"
+  },
+  {
+    "id": "brs-migration-host-status-host-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのホストID（host-{uuid4}形式）。 文字数は41文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-host-status-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-list-all-pages-flag-description",
+    "translation": "リストのコレクション内のすべてのページを表示するには、複数のリクエストを実行してください。"
+  },
+  {
+    "id": "brs-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-list-command-long-description",
+    "translation": "このアカウントにおけるすべてのマイグレーション・プロジェクトを、ページ分割されたリストとして返します。"
+  },
+  {
+    "id": "brs-migration-list-command-short-description",
+    "translation": "マイグレーションの一覧を表示します。"
+  },
+  {
+    "id": "brs-migration-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-list-state-flag-description",
+    "translation": "移行状況でフィルターする。 許容される値は「アクティブ」、「完了」、「削除済み」です。"
+  },
+  {
+    "id": "brs-migration-long-description",
+    "translation": "IBM Cloud BackupおよびRecovery Migration APIは、IBM Cloud BackupおよびRecovery（BRS）を基盤として、ClassicからVPCへのインフラストラクチャー・マイグレーションをオーケストレーションするためのRESTfulインターフェースを提供します。\n\nすべてのリクエストは、`Authorization`ヘッダー（`Authorization: Bearer `）に指定された<iam-token>IBM CloudのIAMベアラートークンを使用して認証を行う必要があります。\n"
+  },
+  {
+    "id": "brs-migration-migration-create-brs-crn-flag-description",
+    "translation": "必須。 このマイグレーションを支える IBM Cloud Backup および 復旧インスタンスの CRN。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-create-command-long-description",
+    "translation": "新しいマイグレーション・プロジェクトを作成します。 すべてのホスト、ボリューム、ワークロード、およびディスカバリー・ジョブは、このマイグレーションの対象範囲に含まれます。 割り当てられた `id` と `crn` を返します。"
+  },
+  {
+    "id": "brs-migration-migration-create-command-short-description",
+    "translation": "マイグレーションを作成します。"
+  },
+  {
+    "id": "brs-migration-migration-create-description-flag-description",
+    "translation": "このマイグレーションに関する、人に読みやすい任意の説明。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-migration-create-name-flag-description",
+    "translation": "必須。 このマイグレーション・プロジェクトの、人に読みやすい名称。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-long-description",
+    "translation": "マイグレーション・プロジェクトとそのすべての子リソースを永久に削除します。 子ワークロードのいずれかでアクティブな実行がある場合、409 を返します。"
+  },
+  {
+    "id": "brs-migration-migration-delete-command-short-description",
+    "translation": "マイグレーションを削除する。"
+  },
+  {
+    "id": "brs-migration-migration-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-get-command-long-description",
+    "translation": "マイグレーション・プロジェクトの詳細な記録全体を返します。"
+  },
+  {
+    "id": "brs-migration-migration-get-command-short-description",
+    "translation": "マイグレーションを取得する。"
+  },
+  {
+    "id": "brs-migration-migration-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-migration-group-long-description",
+    "translation": "マイグレーション・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-migration-group-short-description",
+    "translation": "マイグレーション・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-migration-list-all-pages-flag-description",
+    "translation": "migration-list のコレクションのすべてのページを表示するには、複数のリクエストを実行してください。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-list-command-long-description",
+    "translation": "このアカウントにおけるすべてのマイグレーション・プロジェクトを、ページ分割されたリストとして返します。"
+  },
+  {
+    "id": "brs-migration-migration-list-command-short-description",
+    "translation": "マイグレーションの一覧を表示します。"
+  },
+  {
+    "id": "brs-migration-migration-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-migration-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-migration-list-state-flag-description",
+    "translation": "移行状況でフィルターする。 許容される値は「アクティブ」、「完了」、「削除済み」です。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-update-command-long-description",
+    "translation": "マイグレーション・プロジェクトの `name` または `description` を更新します。"
+  },
+  {
+    "id": "brs-migration-migration-update-command-short-description",
+    "translation": "マイグレーションを更新する。"
+  },
+  {
+    "id": "brs-migration-migration-update-description-flag-description",
+    "translation": "マイグレーション・プロジェクトの新規説明。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-migration-update-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-migration-update-name-flag-description",
+    "translation": "マイグレーション・プロジェクトの新規名称。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-short-description",
+    "translation": "IBM Cloud BackupおよびRecovery Migration APIの管理を行います。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-long-description",
+    "translation": "マイグレーション対象から登録されたボリュームを削除します。 そのボリュームがアクティブなワークロードによって参照されている場合、409 を返します。"
+  },
+  {
+    "id": "brs-migration-volume-delete-command-short-description",
+    "translation": "ボリュームを削除します。"
+  },
+  {
+    "id": "brs-migration-volume-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-delete-volume-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのボリューム ID（vol-{uuid4} 形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-get-command-long-description",
+    "translation": "登録済みのボリュームに関する詳細な記録全体を取得します。これには、現在のインフラストラクチャーのストレージ属性も含まれます。"
+  },
+  {
+    "id": "brs-migration-volume-get-command-short-description",
+    "translation": "ボリュームを取得する。"
+  },
+  {
+    "id": "brs-migration-volume-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-get-volume-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのボリューム ID（vol-{uuid4} 形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-group-long-description",
+    "translation": "ボリューム・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-volume-group-short-description",
+    "translation": "ボリューム・リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-volume-list-all-pages-flag-description",
+    "translation": "volume-list のコレクションのすべてのページを表示するには、複数のリクエストを実行してください。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-list-command-long-description",
+    "translation": "このマイグレーションに登録されているすべてのボリュームのページ分割されたリストを返します。"
+  },
+  {
+    "id": "brs-migration-volume-list-command-short-description",
+    "translation": "ボリュームをリストします。"
+  },
+  {
+    "id": "brs-migration-volume-list-env-flag-description",
+    "translation": "インフラストラクチャー環境でフィルターする。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-volume-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-volume-list-migrated-flag-description",
+    "translation": "マイグレーション状況でフィルターする。"
+  },
+  {
+    "id": "brs-migration-volume-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-volume-list-storage-type-flag-description",
+    "translation": "ストレージ・タイプで絞り込む。 指定可能な値は、block、file、san、local です。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-register-command-long-description",
+    "translation": "ストレージ・ボリュームをマイグレーション・プロジェクトに登録します。 このサービスは、基盤となる IBM Cloud インフラストラクチャーAPIにクエリーを実行し、記録を充実させます。"
+  },
+  {
+    "id": "brs-migration-volume-register-command-short-description",
+    "translation": "ボリュームを登録します。"
+  },
+  {
+    "id": "brs-migration-volume-register-datacenter-flag-description",
+    "translation": "クラシックなデータセンターのスラッグ。 「env」が「classic」の場合に必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-volume-register-env-flag-description",
+    "translation": "必須。 このボリュームが属するインフラストラクチャー環境。 許容される値は、classic、vpcです。"
+  },
+  {
+    "id": "brs-migration-volume-register-global-identifier-flag-description",
+    "translation": "必須。 インフラストラクチャーの生ID（従来の数値文字列またはVPC UUID）。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-volume-register-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-register-region-flag-description",
+    "translation": "VPCリージョン。 「env」が「vpc」の場合は必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-volume-register-storage-type-flag-description",
+    "translation": "必須。 ボリュームのストレージ・タイプ。 指定可能な値は、block、file、san、local です。"
+  },
+  {
+    "id": "brs-migration-volume-register-zone-flag-description",
+    "translation": "VPCゾーン。 「env」が「vpc」の場合は必須です。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-update-command-long-description",
+    "translation": "登録済みボリューム上の `host_attachments` 配列を置き換えます。 配列全体を置き換える必要があります。これはマージ・パッチではありません。 添付ファイルをすべて削除するには、空の配列を使用してください。"
+  },
+  {
+    "id": "brs-migration-volume-update-command-short-description",
+    "translation": "ボリュームのホスト・アタッチメントを更新します。"
+  },
+  {
+    "id": "brs-migration-volume-update-host-attachments-flag-description",
+    "translation": "必須。 HostAttachment 記録の完全な置換配列。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-volume-update-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-volume-update-volume-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのボリューム ID（vol-{uuid4} 形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-create-command-long-description",
+    "translation": "新しいマイグレーション・ワークロードを作成します。 ワークロードとは、ソース・ホスト、1つ以上のデータ・ペイロード、そして必要に応じたスケジューリング・ルールを、1つの管理対象のマイグレーション単位としてまとめたものです。"
+  },
+  {
+    "id": "brs-migration-workload-create-command-short-description",
+    "translation": "ワークロードを作成します。"
+  },
+  {
+    "id": "brs-migration-workload-create-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-create-name-flag-description",
+    "translation": "ワークロードに任意で指定できる、人に読みやすい名前。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-create-payloads-flag-description",
+    "translation": "必須。 データ仕様を含む、1つ以上の送信元ホストと送信先ホストのマッピング。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-long-description",
+    "translation": "マイグレーション・サービスからワークロードの記録と関連するすべての履歴を完全に削除します（メタデータのクリーンアップ）。 ワークロードにアクティブなスケジュールがある場合、サーバーはそのワークロード用にプロビジョニングされた BRS リソースも解放します。  \n- BRS 保護グループを削除します  \n- BRS 保護ポリシーを削除します  \n- ソース・ホストの BRS 登録を解除します  \n- 各ホストの BRS 接続を削除します  \n- このワークロードに紐づく保存済みのバックアップ・スナップショットをすべて削除します  \n\nソースクラウドリソース（Classic VSI、VPC VSI、ボリューム）は、この呼び出しによって**決して**削除されることはありません。 ワークロード記録を削除する前に、`POST /migrations/{migration_id}/workloads/{workload_id}/complete` を使用して、ホストとボリュームを「マイグレーション済み」としてマークしてください。 現在実行中のランがある場合（`state: running`）、409を返します。まずアクティブなランをキャンセルするか、ランが完了するまで待機してください。"
+  },
+  {
+    "id": "brs-migration-workload-delete-command-short-description",
+    "translation": "ワークロードを削除します。"
+  },
+  {
+    "id": "brs-migration-workload-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-delete-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-get-command-long-description",
+    "translation": "マイグレーション・ワークロードの全体の状態（スケジュール、ペイロード・リスト、前回の実行要約を含む）を返します。"
+  },
+  {
+    "id": "brs-migration-workload-get-command-short-description",
+    "translation": "ワークロードを取得する。"
+  },
+  {
+    "id": "brs-migration-workload-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-get-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-group-long-description",
+    "translation": "「ワークロード」リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-workload-group-short-description",
+    "translation": "「ワークロード」リソース用のコマンド。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-all-pages-flag-description",
+    "translation": "「workload-history-list」のコレクションのすべてのページを表示するために、複数のリクエストを実行します。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-long-description",
+    "translation": "指定されたワークロードに対して、完了した実行および進行中の実行を、状態遷移やエラー・メッセージを含めて、時系列順にすべて一覧として返します。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-short-description",
+    "translation": "ワークロードの実行履歴を取得します。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-history-list-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-list-all-pages-flag-description",
+    "translation": "「workload-list」コレクションのすべてのページを表示するために、複数のリクエストを呼び出します。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-list-command-long-description",
+    "translation": "このマイグレーションにおけるすべてのマイグレーション・ワークロードのリストを、ページ分割された形式で返します。"
+  },
+  {
+    "id": "brs-migration-workload-list-command-short-description",
+    "translation": "ワークロードを一覧表示します。"
+  },
+  {
+    "id": "brs-migration-workload-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-workload-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-long-description",
+    "translation": "マイグレーションが完了したことを示し、以下のシーケンスをトリガーします：  \n\n1. **マイグレーション済みとしてマーク** — このワークロードの ペイロードで参照されているすべてのソース・ホストおよびソース・ボリュームに対して `migrated: true` を設定します。  \n\n2. **BRSのクリーンアップ** — このワークロードのためにプロビジョニングされたすべてのBRS課金対象リソース（保護グループ、保護ポリシー、BRS接続、バックアップ・スナップショット、保存済み復旧ポイント）を解放します。  \n\n3. **ソース・リソースの削除**（オプトイン） — `deleteSourceResources` が `true` の場合、サービスは IBM Cloud API 呼び出しを実行して、元のソースVSI/BMおよびそれらにアタッチされたボリュームを削除します。 デフォルトは\n   `false` です。取り消し不可 — 使用時は 注意が必要です。\n\n成功すると、ワークロードは `state: completed` に移行します。 移行を確認するために `GET /migrations/{migration_id}/workloads/{workload_id}` へのリクエストを実行してください。操作が完了すると、レスポンスに `completedAt` が含まれます。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-short-description",
+    "translation": "ワークロードを「完了」としてマークする。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-delete-source-resources-flag-description",
+    "translation": "「true」の場合、BRS のクリーンアップ完了後に元のソース・インフラストラクチャー・リソースを完全に削除します。 取り消し不可。 デフォルト値は\tfalse です。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-long-description",
+    "translation": "ワークロードにデータ・ペイロードのマッピングを追加します。 ペイロードは、ソース・ボリュームと、それを宛先にどのようにレプリケートするかを定義します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-short-description",
+    "translation": "ワークロードにペイロード・マッピングを追加します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-data-specs-flag-description",
+    "translation": "必須。 このペイロード用の 1 つ以上のデータ仕様。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-destination-host-id-flag-description",
+    "translation": "必須。 宛先ホストのマイグレーション・サービスID。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-source-host-id-flag-description",
+    "translation": "必須。 ソース・ホストのマイグレーション・サービスID。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-payload-create-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-long-description",
+    "translation": "ワークロードからペイロード・マッピングを削除します。 このペイロードを参照するアクティブな実行が、このワークロードに存在していてはなりません。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-short-description",
+    "translation": "ワークロードのペイロードを削除します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-payload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのペイロードID（pl-{uuid4}形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-long-description",
+    "translation": "WorkloadPayload リソースに対するコマンドです。"
+  },
+  {
+    "id": "brs-migration-workload-payload-group-short-description",
+    "translation": "WorkloadPayload リソースに対するコマンドです。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-all-pages-flag-description",
+    "translation": "「workload-payload-list」のコレクション内の全ページを表示するために、複数のリクエストを実行します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-long-description",
+    "translation": "指定されたワークロードに対して登録されているすべてのデータ・ペイロードのマッピングを返します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-short-description",
+    "translation": "ワークロードのペイロードをリスト表示します。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-payload-list-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-long-description",
+    "translation": "承認済みまたは実行中のワークロードの実行をキャンセルします。 実行状態を `canceling` に遷移させます。実行がすでにキャンセル中であるか、終端状態にある場合は 409 を返します。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-short-description",
+    "translation": "ワークロードの実行をキャンセルする。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-run-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスの実行ID（run-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-backup-type-flag-description",
+    "translation": "必須。 実行するバックアップのタイプ。 デフォルト値はインクリメンタルです。 許容される値は、full または incremental です。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-long-description",
+    "translation": "設定されたスケジュールを無視して、そのワークロードの実行を即時キューに登録します。 サーバーはリクエストを受け付け、実行IDを返します。 システムが混雑している場合、実際の実行はその後まもなく開始される可能性があります。 ステータスを確認するには、`GET /migrations/{migration_id}/workloads/{workload_id}/runs/{run_id}` をポーリングしてください。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-short-description",
+    "translation": "ワークロードのオンデマンド実行をトリガーします。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-create-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-long-description",
+    "translation": "特定のワークロード実行の現在の状態とメタデータを返します。 オンデマンド実行をトリガーした後、ステータスをポーリングするためにこれを使用してください。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-short-description",
+    "translation": "単一の実行を取得する。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-run-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスの実行ID（run-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-get-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-long-description",
+    "translation": "WorkloadRunリソースに対するコマンド。"
+  },
+  {
+    "id": "brs-migration-workload-run-group-short-description",
+    "translation": "WorkloadRunリソースに対するコマンド。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-all-pages-flag-description",
+    "translation": "「workload-run-list」のコレクション内のすべてのページを表示するために、複数のリクエストを呼び出します。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-long-description",
+    "translation": "指定されたワークロードのすべての実行履歴（スケジュール実行およびオンデマンド実行）を、`startedAt` の降順で返します。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-short-description",
+    "translation": "ワークロードに対するリストの実行。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-limit-flag-description",
+    "translation": "1ページあたりに返されるリソースの最大数（1～100）。 デフォルト値は 50 です。 最大値は100です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-run-type-flag-description",
+    "translation": "実行タイプ（スケジュール実行またはオンデマンド）でフィルターします。 許容される値は、scheduled、on_demandです。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-start-flag-description",
+    "translation": "ページネーション・カーソル — 前回のレスポンスから取得した「next」の値。 最大長は512文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-status-flag-description",
+    "translation": "実行ステータスでフィルタリングする。 許容されるリスト項目は、次のとおりです：accepted、running、canceling、canceled、succeeded、failed。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-workload-run-list-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-long-description",
+    "translation": "ワークロードからレプリケーション・スケジュールを削除し、そのワークロードを「`created`」状態に戻します。 進行中の実行は、最後まで完了させることができます。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-short-description",
+    "translation": "ワークロードからスケジュールを削除します。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-long-description",
+    "translation": "指定されたワークロードの現在のバックアップおよびレプリケーション・スケジュールを返します。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-short-description",
+    "translation": "ワークロードのスケジュールを取得する。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-long-description",
+    "translation": "WorkloadScheduleリソースに対するコマンドです。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-short-description",
+    "translation": "WorkloadScheduleリソースに対するコマンドです。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-flag-description",
+    "translation": "保護ポリシーのバックアップ・スケジュールと保持期間を指定します。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-log-flag-description",
+    "translation": "データベース・ワークロードのログ・バックアップ・スケジュール設定を指定します。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-regular-flag-description",
+    "translation": "保持期間を含む増分バックアップおよび完全バックアップのスケジュール設定を指定します。 「incremental」または「full」が指定された場合、「retention」も指定する必要があります。スケジュールが指定されているにもかかわらず「retention」が指定されていない場合、BRS APIは400を返します。 どちらのスケジュールも指定されていない場合、サービスによって、保存期間が30日間のデフォルトの日次増分スケジュールが自動的に適用されます。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-blackout-window-flag-description",
+    "translation": "必須。 新しい実行が開始されないブラックアウト期間のリスト。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-long-description",
+    "translation": "ワークロードのレプリケーション・スケジュールを作成または完全に置き換えます。 ワークロードが `created` 状態の場合、非同期の移行設定を実行します。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-short-description",
+    "translation": "ワークロードのスケジュールを設定または置き換えます。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-description-flag-description",
+    "translation": "スケジュールの任意の説明。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-extended-retention-flag-description",
+    "translation": "必須。 通常の保存期間に加えて、追加の保存ポリシーが適用されます。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。 最大長は1000項目です。 最小長は0項目です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-migration-id-flag-description",
+    "translation": "必須。 マイグレーション・プロジェクトID（mgr-{uuid4}形式）。 文字数は40文字でなければなりません。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-name-flag-description",
+    "translation": "スケジュールや保護ポリシーの、人間が読みやすい名称。 最大長は 1024 文字です。 最小長は1文字です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-flag-description",
+    "translation": "実行が失敗した場合の再試行方法を制御します。 JSON文字列、または先頭に@を付けたJSONファイルのパスを指定してください。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retries-flag-description",
+    "translation": "実行が失敗とみなされるまでの再試行回数。 最大値は10です。 最小値は 0です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retry-interval-mins-flag-description",
+    "translation": "再試行までの待機時間（分）。 最大値は1440です。 最小値は 1 です。"
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-workload-id-flag-description",
+    "translation": "必須。 マイグレーション・サービスのワークロード ID（wl-{uuid4} 形式）。 文字数は39文字である必要があります。"
+  },
+  {
+    "id": "commands-header-help-menu",
+    "translation": "COMMANDS"
+  },
+  {
+    "id": "config-command-long-description",
+    "translation": "グローバル・オプションの永続構成を制御/表示するためのコマンド。"
+  },
+  {
+    "id": "config-command-short-description",
+    "translation": "永続構成を制御します。"
+  },
+  {
+    "id": "config-error",
+    "translation": "プラグインを構成できませんでした"
+  },
+  {
+    "id": "config-get-command-long-description",
+    "translation": "特定のオプションに対して現在設定されている値を取得します。"
+  },
+  {
+    "id": "config-get-command-short-description",
+    "translation": "オプションの現在設定されている構成値を出力します。"
+  },
+  {
+    "id": "config-get-subcommand-long-description",
+    "translation": "「{{.NAME}}」オプションに現在設定されている値を取得します。"
+  },
+  {
+    "id": "config-get-subcommand-read-error",
+    "translation": "値の読み取り中にエラーが発生しました。"
+  },
+  {
+    "id": "config-get-subcommand-short-description",
+    "translation": "「{{.NAME}}」に現在設定されている値を印刷します"
+  },
+  {
+    "id": "config-list-command-long-description",
+    "translation": "現在設定されているすべての構成値をリストします。"
+  },
+  {
+    "id": "config-list-command-short-description",
+    "translation": "現在設定されている構成値を出力します。"
+  },
+  {
+    "id": "config-list-read-error",
+    "translation": "「{{.NAME}}」の読み取り中にエラーが発生しました。表示されません。"
+  },
+  {
+    "id": "config-set-command-long-description",
+    "translation": "特定のオプションの新しい構成値を設定します。"
+  },
+  {
+    "id": "config-set-command-short-description",
+    "translation": "オプションの構成値を設定します。"
+  },
+  {
+    "id": "config-set-subcommand-long-description",
+    "translation": "「{{.NAME}}」オプションに新しい値を設定してください。"
+  },
+  {
+    "id": "config-set-subcommand-short-description",
+    "translation": "「{{.NAME}}」の値を設定します"
+  },
+  {
+    "id": "config-subcommand-no-value-set",
+    "translation": "値が設定されていません。 値を設定するには、「set」コマンドを使用します。"
+  },
+  {
+    "id": "config-subcommand-set-error",
+    "translation": "構成値の設定でエラーが発生しました。"
+  },
+  {
+    "id": "config-subcommand-unset-error",
+    "translation": "構成値の設定解除中にエラーが発生しました。"
+  },
+  {
+    "id": "config-unset-command-long-description",
+    "translation": "特定のオプションに対して現在設定されている値を設定解除します。"
+  },
+  {
+    "id": "config-unset-command-short-description",
+    "translation": "オプションの構成値を設定解除します。"
+  },
+  {
+    "id": "config-unset-subcommand-long-description",
+    "translation": "「{{.NAME}}」オプションの現在設定されている値を設定解除してください。"
+  },
+  {
+    "id": "config-unset-subcommand-short-description",
+    "translation": "「{{.NAME}}」の値を設定解除します"
+  },
+  {
+    "id": "confirm-delete",
+    "translation": "削除してもよろしいですか?"
+  },
+  {
+    "id": "confirmation-error",
+    "translation": "確認できませんでした"
+  },
+  {
+    "id": "credentials-error",
+    "translation": "プラグインを認証できません。\n「ibmcloud login」を使用してログインするか、資格情報を環境変数としてエクスポートするか、もしくは資格情報ファイルを保存してください。\n詳しくは、https://github.com/IBM/ibm-cloud-sdk-common/blob/main/README.md#define-configuration-properties を参照してください。\nエラー"
+  },
+  {
+    "id": "empty-error-response-message",
+    "translation": "サービスが内容のないエラー応答を返しました。 エラー情報を参照"
+  },
+  {
+    "id": "error-getting-query-param",
+    "translation": "URLから次のページ照会パラメーターを取得中にエラーが発生しました。"
+  },
+  {
+    "id": "examples-header-help-menu",
+    "translation": "例"
+  },
+  {
+    "id": "extraneous-json-field",
+    "translation": "JSON フラグにサポートされないフィールドがあります。「{{.FLAG_NAME}}」: 「{{.FIELD_PATH}}」"
+  },
+  {
+    "id": "extraneous-json-fields",
+    "translation": "JSON フラグに複数のサポートされないフィールドがあります。「{{.FLAG_NAME}}」: 「{{.FIELD_PATH}}」"
+  },
+  {
+    "id": "file-closing-error",
+    "translation": "ファイル「{{.FILENAME}}」のクローズエラー"
+  },
+  {
+    "id": "file-conversion-error",
+    "translation": "インターフェース変換：ファイル引数がio.ReadCloserではありません"
+  },
+  {
+    "id": "file-opening-error",
+    "translation": "ファイル '{{.FILENAME}}' を開くときにエラーが発生しました"
+  },
+  {
+    "id": "file-reading-error",
+    "translation": "ファイル '{{.FILENAME}}' の読み取り中にエラーが発生しました"
+  },
+  {
+    "id": "file-response-error",
+    "translation": "ファイル '{{.FILENAME}}' への応答の書き込み中にエラーが発生しました"
+  },
+  {
+    "id": "final-usage-line-help-menu",
+    "translation": "コマンドについて詳しくは、「ibmcloud {{.COMMAND_PATH}} <command> --help」を使用してください。"
+  },
+  {
+    "id": "flag-validation-error-empty-string",
+    "translation": "必須の{{.FLAG}}オプションは空であってはなりません。"
+  },
+  {
+    "id": "flag-validation-error-required-flag",
+    "translation": "{{.FLAG}}オプションは必須です。"
+  },
+  {
+    "id": "force-flag-description",
+    "translation": "確認なしで操作を強制実行します。"
+  },
+  {
+    "id": "global-options-header-help-menu",
+    "translation": "グローバル・オプション"
+  },
+  {
+    "id": "jmes-query-global-flag-description",
+    "translation": "出力をカスタマイズするにはJMESPathクエリーを指定します。"
+  },
+  {
+    "id": "jmespath-application-error",
+    "translation": "JmesPathクエリーを結果に適用中にエラーが発生しました"
+  },
+  {
+    "id": "jmespath-compile-error",
+    "translation": "JmesPath照会:「{{.QUERY}}」のコンパイル中にエラーが発生しました。"
+  },
+  {
+    "id": "jmespath-queries-assertion-error",
+    "translation": "JMESPath クエリの設定エラー。 引数のタイプは「JMESPathQueries」でなければならず、「{{.TYPE}}」ではありません。"
+  },
+  {
+    "id": "json-conversion-error",
+    "translation": "回答オブジェクトをJSONに変換中にエラーが発生しました"
+  },
+  {
+    "id": "json-parsing-error",
+    "translation": "JSON フラグ「{{.FLAG_NAME}}」の構文解析中にエラーが発生しました"
+  },
+  {
+    "id": "log-file-creation-error",
+    "translation": "ログ・ファイル「{{.PATH}}」の作成中にエラーが発生しました。\n{{.ERROR}}\n\n"
+  },
+  {
+    "id": "missing-flags-argument-error",
+    "translation": "フラグには引数が必要です: {{.FLAG}}"
+  },
+  {
+    "id": "missing-required-flags-error",
+    "translation": "必須フラグ {{.FLAGS}} が設定されていません"
+  },
+  {
+    "id": "mutually-exclusive-fields",
+    "translation": "{{.FLAG_NAME}}オプションは、個別に設定可能なサブフィールド・オプションと相互排他の関係にあります。"
+  },
+  {
+    "id": "name-header-help-menu",
+    "translation": "名前"
+  },
+  {
+    "id": "next-page-command-message",
+    "translation": "結果の次のページを取得するには、「ibmcloud {{.ARGS}}」を実行します。"
+  },
+  {
+    "id": "no-credentials",
+    "translation": "提供された資格情報がありません。"
+  },
+  {
+    "id": "no-data-for-table",
+    "translation": "表示するものがありません。"
+  },
+  {
+    "id": "no-service-response-error",
+    "translation": "サービスから情報は返されなかった"
+  },
+  {
+    "id": "operation-metadata-assertion-error",
+    "translation": "操作メタデータの設定エラー。 引数のタイプは「OperationMetadata」でなければならず、「{{.TYPE}}」ではありません。"
+  },
+  {
+    "id": "options-header-help-menu",
+    "translation": "オプション"
+  },
+  {
+    "id": "output-file-confirmation",
+    "translation": "{{.FILENAME}} に書き込まれる出力"
+  },
+  {
+    "id": "output-global-flag-description",
+    "translation": "出力フォーマットを選択します。「json」、「yaml」、「tui」、または「table」を選択できます。"
+  },
+  {
+    "id": "parsing-error",
+    "translation": "フラグ '{{.FLAG_NAME}}' を '{{.TYPE}}' として構文解析中にエラーが発生しました"
+  },
+  {
+    "id": "prefetch-error",
+    "translation": "If-Matchヘッダー用のリソースのプリフェッチに失敗しました"
+  },
+  {
+    "id": "quiet-global-flag-description",
+    "translation": "冗長メッセージを抑制します。"
+  },
+  {
+    "id": "response-processing-error",
+    "translation": "要求を行えなかったか、応答を処理できませんでした。 エラー情報を参照"
+  },
+  {
+    "id": "root-command-error",
+    "translation": "コマンドの実行中にエラーが発生しました"
+  },
+  {
+    "id": "service-url-global-flag-description",
+    "translation": "APIの基本エンドポイント URL を指定します。"
+  },
+  {
+    "id": "show-help",
+    "translation": "ヘルプの表示"
+  },
+  {
+    "id": "suggestions",
+    "translation": "類似のコマンド: \n{{.SUGGESTIONS}}\n"
+  },
+  {
+    "id": "truncated-table",
+    "translation": "元の結果は、ウィンドウの幅を超えないように切り捨てられました。({{.TRUNCATED_COLUMNS}} 列は非表示)"
+  },
+  {
+    "id": "tui-app-error",
+    "translation": "TUIビューの実行中にエラーが発生しました。 "
+  },
+  {
+    "id": "tui-button-cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "id": "tui-button-ok",
+    "translation": "OK"
+  },
+  {
+    "id": "tui-button-quit",
+    "translation": "終了"
+  },
+  {
+    "id": "tui-button-save",
+    "translation": "保存"
+  },
+  {
+    "id": "tui-close",
+    "translation": "前のテーブルに戻る"
+  },
+  {
+    "id": "tui-down",
+    "translation": "下へ移動"
+  },
+  {
+    "id": "tui-end",
+    "translation": "最後に移動"
+  },
+  {
+    "id": "tui-end-key",
+    "translation": "終了"
+  },
+  {
+    "id": "tui-enter-key",
+    "translation": "入力"
+  },
+  {
+    "id": "tui-esc-key",
+    "translation": "esc"
+  },
+  {
+    "id": "tui-exit-prompt",
+    "translation": "アプリケーションを終了しますか?"
+  },
+  {
+    "id": "tui-header-path",
+    "translation": "パス:"
+  },
+  {
+    "id": "tui-help",
+    "translation": "ヘルプの表示"
+  },
+  {
+    "id": "tui-help-dialog-title",
+    "translation": "ヘルプ"
+  },
+  {
+    "id": "tui-home-key",
+    "translation": "ホーム"
+  },
+  {
+    "id": "tui-left",
+    "translation": "左へ移動"
+  },
+  {
+    "id": "tui-pagedown",
+    "translation": "1ページ下がる"
+  },
+  {
+    "id": "tui-pagedown-key",
+    "translation": "ページダウン"
+  },
+  {
+    "id": "tui-pageup",
+    "translation": "1ページ上がる"
+  },
+  {
+    "id": "tui-pageup-key",
+    "translation": "ページアップ"
+  },
+  {
+    "id": "tui-path",
+    "translation": "パス"
+  },
+  {
+    "id": "tui-quit",
+    "translation": "quit"
+  },
+  {
+    "id": "tui-right",
+    "translation": "右へ移動"
+  },
+  {
+    "id": "tui-save-table-dialog-title",
+    "translation": "表の保存"
+  },
+  {
+    "id": "tui-save-table-error",
+    "translation": "表をファイル「{{.PATH}}」に書き込み中にエラーが発生しました: {{.ERROR}}"
+  },
+  {
+    "id": "tui-save-table-long",
+    "translation": "現在の表をファイル(JSON)に書き込む"
+  },
+  {
+    "id": "tui-select-cell",
+    "translation": "セルの選択"
+  },
+  {
+    "id": "tui-start",
+    "translation": "開始する"
+  },
+  {
+    "id": "tui-up",
+    "translation": "上へ移動"
+  },
+  {
+    "id": "unknown-flag-error",
+    "translation": "不明なフラグ: {{.FLAG}}"
+  },
+  {
+    "id": "unknown-shorthand-flag-error",
+    "translation": "不明な省略表現フラグ: {{.GIVEN_SHORTHANDS}} の {{.UNKNOWN_SHORTHAND}}"
+  },
+  {
+    "id": "unregistered-command",
+    "translation": "'{{.COMMAND}}' は登録済みコマンドではありません。 「ibmcloud {{.NAMESPACE}} help」を参照してください。"
+  },
+  {
+    "id": "usage-header-help-menu",
+    "translation": "USAGE"
+  },
+  {
+    "id": "version-global-flag",
+    "translation": "プラグ・インのバージョン。"
+  },
+  {
+    "id": "version-header-help-menu",
+    "translation": "VERSION"
+  },
+  {
+    "id": "yaml-conversion-error",
+    "translation": "結果をYAMLに変換中にエラーが発生しました"
+  }
+]

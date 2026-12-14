@@ -1,0 +1,22 @@
+version: "2"
+linters:
+  enable:
+    - gosec
+  exclusions:
+    presets:
+      - comments
+      - common-false-positives
+      - legacy
+      - std-error-handling
+    rules:
+      - linters:
+          - gosec
+        path: (.+)_test\.go
+  settings:
+    staticcheck:
+      checks:
+        - all
+        - -ST1001
+        - -ST1003
+run:
+  timeout: 5m

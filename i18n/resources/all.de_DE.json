@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "additional-commands-help-menu",
+    "translation": "Zusätzliche Befehle"
+  },
+  {
+    "id": "additional-help-topics-header-help-menu",
+    "translation": "ZUSÄTZLICHE HILFETHEMEN"
+  },
+  {
+    "id": "aliases-header-help-menu",
+    "translation": "ALIASNAMEN"
+  },
+  {
+    "id": "brs-migration-bad-url-error-message",
+    "translation": "Ungültige URL: Legen Sie die Basis-URL mit der Umgebungsvariablen BRS_MIGRATION_URL oder mit dem Schlüssel in einer Datei für Berechtigungsnachweise fest."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-long-description",
+    "translation": "Bricht einen anstehenden oder einen aktiven Erkennungsjob ab. Bereits registrierte Hosts sind nicht betroffen. Gibt den Wert 409 zurück, wenn der Job bereits einen Endstatus (`completed`, `failed` oder `canceled`) aufweist."
+  },
+  {
+    "id": "brs-migration-discover-cancel-command-short-description",
+    "translation": "Bricht einen Erkennungsjob ab."
+  },
+  {
+    "id": "brs-migration-discover-cancel-job-id-flag-description",
+    "translation": "Erforderlich. Die eindeutige ID des Erkennungsjobs (Format „job-{uuid4}“). Die maximale Länge beträgt 100 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-discover-cancel-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-discover-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-create-command-long-description",
+    "translation": "Startet die einmalige Ausführung eines Erkennungsjobs, der die Infrastruktur von IBM Cloud nach Rechen- und Speicherressourcen in der angegebenen Umgebung (`classic` oder `vpc`) abfragt, und gibt sofort einen Wert für `job_id` (Job-ID) zurück. Führen Sie die Abfrage `GET /migrations/{migration_id}/discover/{job_id}` durch, um den Status und Zusammenfassungen von Zahlen abzurufen. Kontenübergreifende Erkennung: Geben Sie für `credentials_crn` einen CRN an, der auf einen geheimen IBM Cloud Secrets Manager-Schlüssel verweist, welcher seinerseits die ID des Zielkontos und den API-Schlüssel enthält. Der Migrationsservice verwendet eine Service-to-Service-Vertrauensbeziehung (S2S-Vertrauensbeziehung), um den geheimen Schlüssel zur Laufzeit abzurufen. Der unformatierte Schlüssel wird zu keinem Zeitpunkt gespeichert oder zurückgegeben."
+  },
+  {
+    "id": "brs-migration-discover-create-command-short-description",
+    "translation": "Startet einen Erkennungsjob."
+  },
+  {
+    "id": "brs-migration-discover-create-compute-flag-description",
+    "translation": "Filter für den Rechenressourcentyp für einen Erkennungsjob. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-discover-create-compute-types-flag-description",
+    "translation": "Typen der Rechenressourcen, die einbezogen werden sollen. Das Übergehen dieser Angabe bewirkt, dass alle Typen einbezogen werden. Zulässige Listenelemente: virtual_server, bare_metal. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-discover-create-credentials-crn-flag-description",
+    "translation": "CRN eines geheimen IBM Secrets Manager-Schlüssels, der die ID des Quellenkontos und den API-Schlüssel enthält. Wird zur Laufzeit über das Service-to-Service-Vertrauensverhältnis (S2S-Vertrauensverhältnis) abgerufen. Erforderlich für die kontenübergreifende Erkennung. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-discover-create-env-flag-description",
+    "translation": "Erforderlich. Infrastrukturumgebung, die erkannt werden soll. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-discover-create-location-datacenters-flag-description",
+    "translation": "Rechenzentren vom Typ „Classic“ (z. B. dal10, wdc07). Nur „Classic“. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-discover-create-location-flag-description",
+    "translation": "Filter für den Standort für einen Erkennungsjob. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-discover-create-location-regions-flag-description",
+    "translation": "Regionen (z. B. us-south, eu-gb). Nur „VPC“. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-discover-create-location-zones-flag-description",
+    "translation": "Zonen innerhalb der ausgewählten Regionen (z. B. us-south-1). Nur „VPC“. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-discover-create-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-discover-create-storage-flag-description",
+    "translation": "Filter für den Speichertyp für einen Erkennungsjob. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-discover-create-storage-types-flag-description",
+    "translation": "Speichertypen, die einbezogen werden sollen. Das Übergehen dieser Angabe bewirkt, dass alle Typen einbezogen werden. Zulässige Listenelemente: block, file, san, local. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-discover-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-get-command-long-description",
+    "translation": "Gibt den aktuellen Zustand und Zusammenfassungen der Gesamtzahlen eines Erkennungsjobs zurück."
+  },
+  {
+    "id": "brs-migration-discover-get-command-short-description",
+    "translation": "Ruft einen Erkennungsjob ab."
+  },
+  {
+    "id": "brs-migration-discover-get-job-id-flag-description",
+    "translation": "Erforderlich. Die eindeutige ID des Erkennungsjobs (Format „job-{uuid4}“). Die maximale Länge beträgt 100 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-discover-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-discover-group-long-description",
+    "translation": "Befehle zum Erkennen einer Ressource."
+  },
+  {
+    "id": "brs-migration-discover-group-short-description",
+    "translation": "Befehle zum Erkennen einer Ressource."
+  },
+  {
+    "id": "brs-migration-discover-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „discover-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-discover-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-discover-list-command-long-description",
+    "translation": "Gibt alle Erkennungsjobs für diese Migration nach `createdAt` in absteigender Reihenfolge sortiert zurück."
+  },
+  {
+    "id": "brs-migration-discover-list-command-short-description",
+    "translation": "Listet Erkennungsaufträge auf."
+  },
+  {
+    "id": "brs-migration-discover-list-env-flag-description",
+    "translation": "Filtert Erkennungsjobsnach Infrastrukturumgebung. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-discover-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-discover-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-discover-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-discover-list-state-flag-description",
+    "translation": "Filtert Erkennungsjobs nach aktuellem Status. Zulässige Werte: pending, running, completed, failed, canceled."
+  },
+  {
+    "id": "brs-migration-host-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-delete-command-long-description",
+    "translation": "Entfernt einen registrierten Host aus der Migration. Gibt den Wert 409 zurück, wenn der Host von einer aktiven Workload referenziert wird."
+  },
+  {
+    "id": "brs-migration-host-delete-command-short-description",
+    "translation": "Löscht einen Host."
+  },
+  {
+    "id": "brs-migration-host-delete-host-id-flag-description",
+    "translation": "Erforderlich. Die Host-ID des Migrationsservice (Format „host-{uuid4}“). Die Länge muss 41 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-get-command-long-description",
+    "translation": "Ruft den vollständigen Detaildatensatz für einen registrierten Host einschließlich der Attribute für die Rechenressourcen der Live-Infrastruktur ab."
+  },
+  {
+    "id": "brs-migration-host-get-command-short-description",
+    "translation": "Ruft einen Host ab."
+  },
+  {
+    "id": "brs-migration-host-get-host-id-flag-description",
+    "translation": "Erforderlich. Die Host-ID des Migrationsservice (Format „host-{uuid4}“). Die Länge muss 41 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-group-long-description",
+    "translation": "Befehle für die Host-Ressource."
+  },
+  {
+    "id": "brs-migration-host-group-short-description",
+    "translation": "Befehle für die Host-Ressource."
+  },
+  {
+    "id": "brs-migration-host-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „host-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-host-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-list-command-long-description",
+    "translation": "Gibt eine paginierte Liste aller registrierten Hosts für diese Migration zurück."
+  },
+  {
+    "id": "brs-migration-host-list-command-short-description",
+    "translation": "Listet Hosts auf."
+  },
+  {
+    "id": "brs-migration-host-list-env-flag-description",
+    "translation": "Filtert nach Infrastrukturumgebung. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-host-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-host-list-migrated-flag-description",
+    "translation": "Filtert nach Migrationsstatus."
+  },
+  {
+    "id": "brs-migration-host-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-host-list-type-flag-description",
+    "translation": "Filtert nach Typ von Rechenressource. Zulässige Werte: virtual_server, bare_metal."
+  },
+  {
+    "id": "brs-migration-host-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-register-command-long-description",
+    "translation": "Registriert einen Rechenhost im Migrationsprojekt. Der Service bereitet den Datensatz auf, indem er die API der zugrunde liegenden IBM Cloud-Infrastruktur abfragt."
+  },
+  {
+    "id": "brs-migration-host-register-command-short-description",
+    "translation": "Registriert einen Host."
+  },
+  {
+    "id": "brs-migration-host-register-datacenter-flag-description",
+    "translation": "Slug eines Rechenzentrums vom Typ „Classic“. Erforderlich, wenn „env“ den Wert „classic“ hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-host-register-env-flag-description",
+    "translation": "Erforderlich. Infrastrukturumgebung, zu der dieser Host gehört. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-host-register-global-identifier-flag-description",
+    "translation": "Erforderlich. ID der unformatierten Infrastruktur des Hosts (numerische ID bei „Classic“ oder UUID bei „VPC“). Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-host-register-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-register-region-flag-description",
+    "translation": "VPC-Region. Erforderlich, wenn 'env' den Wert 'vpc' hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-host-register-type-flag-description",
+    "translation": "Erforderlich. Gibt an, ob der Host eine Instanz eines virtuellen Servers oder ein Bare-Metal-Server ist. Zulässige Werte: virtual_server, bare_metal."
+  },
+  {
+    "id": "brs-migration-host-register-zone-flag-description",
+    "translation": "VPC-Zone. Erforderlich, wenn 'env' den Wert 'vpc' hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-host-status-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-host-status-command-long-description",
+    "translation": "Ruft den Echtzeitstatus und die Ressourcendetails des Hosts direkt aus der zugrunde liegenden Infrastruktur („Classic“ oder „VPC“) ab. Berechnungsfelder werden zum Zeitpunkt des Aufrufs über die Infrastruktur-API aktualisiert. Gibt aus Gründen der Konsistenz dasselbe `Host`-Schema zurück wie `GET /migrations/{migration_id}/hosts/{host_id}`."
+  },
+  {
+    "id": "brs-migration-host-status-command-short-description",
+    "translation": "Ruft den aktuellen Status eines Hosts ab."
+  },
+  {
+    "id": "brs-migration-host-status-host-id-flag-description",
+    "translation": "Erforderlich. Die Host-ID des Migrationsservice (Format „host-{uuid4}“). Die Länge muss 41 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-host-status-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-list-command-long-description",
+    "translation": "Gibt eine paginierte Liste aller Migrationsprojekte für dieses Konto zurück."
+  },
+  {
+    "id": "brs-migration-list-command-short-description",
+    "translation": "Listet Migrationen auf."
+  },
+  {
+    "id": "brs-migration-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-list-state-flag-description",
+    "translation": "Filtert nach Migrationszustand. Zulässige Werte: active, completed, deleted."
+  },
+  {
+    "id": "brs-migration-long-description",
+    "translation": "Die API für IBM Cloud Backup and Recovery Migration stellt eine RESTful-Schnittstelle für die Orchestrierung von Migrationen von Infrastrukturen vom Typ „Classic“ zum Typ „VPC“ bereit, die von IBM Cloud Backup and Recovery (BRS) unterstützt werden. \n\nAlle Anfragen müssen mit einem IBM Cloud IAM-Bearer-Token authentifiziert werden, das im `Authorization`-Header angegeben wird (`Authorization: Bearer <iam-token>`).\n."
+  },
+  {
+    "id": "brs-migration-migration-create-brs-crn-flag-description",
+    "translation": "Erforderlich. CRN der Instanz des IBM Cloud Backup and Recovery Service, die die dieser Migration zugrunde liegt. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-migration-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-create-command-long-description",
+    "translation": "Erstellt ein neues Migrationsprojekt. Alle Hosts, Datenträgerm Workloads und Erkennungsjobs sind in den Umfang dieser Migration einbezogen. Gibt die Werte für `id` und `crn` zurück."
+  },
+  {
+    "id": "brs-migration-migration-create-command-short-description",
+    "translation": "Erstellt Sie eine Migration."
+  },
+  {
+    "id": "brs-migration-migration-create-description-flag-description",
+    "translation": "Optionale lesbare Beschreibung dieser Migration. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-migration-create-name-flag-description",
+    "translation": "Erforderlich. Lesbarer Name für dieses Migrationsprojekt. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-long-description",
+    "translation": "Löscht ein Migrationsprojekt und alle untergeordneten Ressourcen dauerhaft. Gibt den Wert 409 zurück, wenn für eine untergeordnete Workload eine aktive Ausführung vorliegt."
+  },
+  {
+    "id": "brs-migration-migration-delete-command-short-description",
+    "translation": "Löscht eine Migration."
+  },
+  {
+    "id": "brs-migration-migration-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-migration-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-get-command-long-description",
+    "translation": "Gibt den vollständigen Detaildatensatz für ein Migrationsprojekt zurück."
+  },
+  {
+    "id": "brs-migration-migration-get-command-short-description",
+    "translation": "Ruft eine Migration ab."
+  },
+  {
+    "id": "brs-migration-migration-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-migration-group-long-description",
+    "translation": "Befehle für die Migrationsressource."
+  },
+  {
+    "id": "brs-migration-migration-group-short-description",
+    "translation": "Befehle für die Migrationsressource."
+  },
+  {
+    "id": "brs-migration-migration-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „migration-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-migration-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-list-command-long-description",
+    "translation": "Gibt eine paginierte Liste aller Migrationsprojekte für dieses Konto zurück."
+  },
+  {
+    "id": "brs-migration-migration-list-command-short-description",
+    "translation": "Listet Migrationen auf."
+  },
+  {
+    "id": "brs-migration-migration-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-migration-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-migration-list-state-flag-description",
+    "translation": "Filtert nach Migrationszustand. Zulässige Werte: active, completed, deleted."
+  },
+  {
+    "id": "brs-migration-migration-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-migration-update-command-long-description",
+    "translation": "Aktualisiert die Werte für `name` (Name) oder `description` (Beschreibung) eines Migrationsprojekts."
+  },
+  {
+    "id": "brs-migration-migration-update-command-short-description",
+    "translation": "Aktualisiert eine Migration."
+  },
+  {
+    "id": "brs-migration-migration-update-description-flag-description",
+    "translation": "Neue Beschreibung für das Migrationsprojekt. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-migration-update-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-migration-update-name-flag-description",
+    "translation": "Neuer Name für das Migrationsprojekt. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-short-description",
+    "translation": "Verwaltet die API von IBM Cloud Backup and Recovery Migration."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-long-description",
+    "translation": "Entfernt einen registrierten Datensatz aus der Migration. Gibt den Wert 409 zurück, wenn der Datenträger von einer aktiven Workload referenziert wird."
+  },
+  {
+    "id": "brs-migration-volume-delete-command-short-description",
+    "translation": "Datenträger löschen."
+  },
+  {
+    "id": "brs-migration-volume-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-delete-volume-id-flag-description",
+    "translation": "Erforderlich. Die Datenträger-ID des Migrationsservice (Format „vol-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-get-command-long-description",
+    "translation": "Ruft den vollständigen Detaildatensatz für einen registrierten Datenträger einschließlich der Speicherattribute für die aktuelle Infrastruktur ab."
+  },
+  {
+    "id": "brs-migration-volume-get-command-short-description",
+    "translation": "Ruft einen Datentgräger ab."
+  },
+  {
+    "id": "brs-migration-volume-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-get-volume-id-flag-description",
+    "translation": "Erforderlich. Die Datenträger-ID des Migrationsservice (Format „vol-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-group-long-description",
+    "translation": "Befehle für die Datenträgerressource"
+  },
+  {
+    "id": "brs-migration-volume-group-short-description",
+    "translation": "Befehle für die Datenträgerressource"
+  },
+  {
+    "id": "brs-migration-volume-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „volume-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-volume-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-list-command-long-description",
+    "translation": "Gibt eine paginierte Liste aller für diese Migration registrierten Datenträger zurück."
+  },
+  {
+    "id": "brs-migration-volume-list-command-short-description",
+    "translation": "Listet Datenträger auf."
+  },
+  {
+    "id": "brs-migration-volume-list-env-flag-description",
+    "translation": "Filtert nach Infrastrukturumgebung. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-volume-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-volume-list-migrated-flag-description",
+    "translation": "Filtert nach Migrationsstatus."
+  },
+  {
+    "id": "brs-migration-volume-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-volume-list-storage-type-flag-description",
+    "translation": "Filtert nach Speichertyp. Zulässige Werte: block, file, san, local."
+  },
+  {
+    "id": "brs-migration-volume-register-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-register-command-long-description",
+    "translation": "Registriert einen Speicherdatenträger im Migrationsprojekt. Der Service bereitet den Datensatz auf, indem er die API der zugrunde liegenden IBM Cloud-Infrastruktur abfragt."
+  },
+  {
+    "id": "brs-migration-volume-register-command-short-description",
+    "translation": "Registriert einen Datenträger."
+  },
+  {
+    "id": "brs-migration-volume-register-datacenter-flag-description",
+    "translation": "Slug eines Rechenzentrums vom Typ „Classic“. Erforderlich, wenn „env“ den Wert „classic“ hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-volume-register-env-flag-description",
+    "translation": "Erforderlich. Infrastrukturumgebung, zu der dieser Datenträger gehört. Zulässige Werte: classic, vpc."
+  },
+  {
+    "id": "brs-migration-volume-register-global-identifier-flag-description",
+    "translation": "Erforderlich. Datenträger-ID der unformatierten Infrastruktur (numerische Zeichenfolge bei „Classic“ oder UUID bei „VPC“). Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-volume-register-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-register-region-flag-description",
+    "translation": "VPC-Region. Erforderlich, wenn 'env' den Wert 'vpc' hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-volume-register-storage-type-flag-description",
+    "translation": "Erforderlich. Speichertyp des Datenträgers. Zulässige Werte: block, file, san, local."
+  },
+  {
+    "id": "brs-migration-volume-register-zone-flag-description",
+    "translation": "VPC-Zone. Erforderlich, wenn 'env' den Wert 'vpc' hat. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-volume-update-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-volume-update-command-long-description",
+    "translation": "Ersetzt das Array `host_attachments` auf einem registrierten Datenträger. Das vollständige Ersatzarray muss bereitgestellt werden – es handelt sich hierbei nicht um eine Korrektur mit Zusammenführung (Merge-Patch). Verwenden Sie ein leeres Array, um den Inhalt alle Anhänge zu löschen."
+  },
+  {
+    "id": "brs-migration-volume-update-command-short-description",
+    "translation": "Aktualisiert die Host-Anhänge eines Datenträgers."
+  },
+  {
+    "id": "brs-migration-volume-update-host-attachments-flag-description",
+    "translation": "Erforderlich. Vollständiges Ersatzarray von „HostAttachment“-Datensätzen. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-volume-update-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-volume-update-volume-id-flag-description",
+    "translation": "Erforderlich. Die Datenträger-ID des Migrationsservice (Format „vol-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-create-command-long-description",
+    "translation": "Erstellt eine neue Migrationsworkload. Eine Workload fasst einen Quellenhost, eine oder mehrere Nutzlasten mit Daten sowie optionale Zeitplanungsregeln zu einer einzigen verwalteten Migrationseinheit zusammen."
+  },
+  {
+    "id": "brs-migration-workload-create-command-short-description",
+    "translation": "Erstellt eine .Workload"
+  },
+  {
+    "id": "brs-migration-workload-create-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-create-name-flag-description",
+    "translation": "Optionaler lesbarer Name für die Workload. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-create-payloads-flag-description",
+    "translation": "Erforderlich. Eine oder mehrere Zuordnungen von Quellen- zu Zielhosts mit Datenspezifikationen. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-long-description",
+    "translation": "Entfernt den Workload-Datensatz und den gesamten zugehörigen Verlauf dauerhaft aus dem Migrationsservice (Metadatenbereinigung). Wenn für die Workload ein aktiver Zeitplan vorhanden ist, baut der Server auch die BRS-Ressourcen ab, die dafür bereitgestellt wurden:\n– Die BRS-Schutzrichtlinie wird gelöscht \n– Die Registrierung der Quellenhosts beim BRS wird aufgehoben \n– Die BRS-Verbindungen für jeden Host werden gelöscht \n– Alle gespeicherten Sicherungssnapshots, die an diese Workload gebunden sind, werden gelöscht \nCloud-Ressourcen der Quelle (VSIs vom Typ „Classic“, VSIs vom Typ „VPC“, Datenträger) werden durch diesen Aufruf **in keinem Fall** gelöscht. Kennzeichnen Sie Hosts und Datenträger mit `POST /migrations/{migration_id}/workloads/{workload_id}/complete` als migriert, bevor Sie den Workload-Datensatz löschen. Gibt den Wert 409 zurück, wenn gegenwärtig eine Ausführung aktiv ist (`state: running`). Brechen Sie zuerst die aktive Ausführung ab oder warten Sie, bis sie abgeschlossen ist."
+  },
+  {
+    "id": "brs-migration-workload-delete-command-short-description",
+    "translation": "Löscht eine Workload."
+  },
+  {
+    "id": "brs-migration-workload-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-delete-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-get-command-long-description",
+    "translation": "Gibt den vollständigen Zustand einer Migrationsworkload einschließlich Zeitplan, Nutzlastliste und Zusammenfassung der letzten Ausführung zurück."
+  },
+  {
+    "id": "brs-migration-workload-get-command-short-description",
+    "translation": "Ruft eine Workload ab."
+  },
+  {
+    "id": "brs-migration-workload-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-get-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-group-long-description",
+    "translation": "Befehle für die Workloadressource"
+  },
+  {
+    "id": "brs-migration-workload-group-short-description",
+    "translation": "Befehle für die Workloadressource"
+  },
+  {
+    "id": "brs-migration-workload-history-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „workload-history-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-long-description",
+    "translation": "Gibt eine chronologische Liste aller abgeschlossenen und in Bearbeitung befindlichen Ausführungen für die angegebene Workload einschließlich Statustransitionen und Fehlermeldungen zurück."
+  },
+  {
+    "id": "brs-migration-workload-history-list-command-short-description",
+    "translation": "Ruft den Verlauf der Workloadausführung ab."
+  },
+  {
+    "id": "brs-migration-workload-history-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-workload-history-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-history-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-history-list-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „workload-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-workload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-list-command-long-description",
+    "translation": "Gibt eine paginierte Liste aller Migrationsworkloads für diese Migration zurück."
+  },
+  {
+    "id": "brs-migration-workload-list-command-short-description",
+    "translation": "Listet Workloads auf."
+  },
+  {
+    "id": "brs-migration-workload-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-workload-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-long-description",
+    "translation": "Signalisiert, dass die Migration abgeschlossen ist, und löst die folgende Folge von Vorgängen aus: 1. **Kennzeichnung als „Migriert“: – Legt `migrated: true` für alle Quellenhosts und \nQuellendatenträger fest, die von der Nutzlast dieser Workload referenziert werden. \n\n2. **BRS-Bereinigung** – Baut alle kostenpflichtigen BRS-Ressourcen ab, die für diese \nWorkload eingerichtet wurden (Schutzgruppe, Schutzrichtinie, BRS-Verbindungen, \nSicherungssnapshots, gespeicherte Wiederherstellungspunkte). \n\n3. **Löschung der Quellenressource** (Opt-in) – Wenn für `deleteSourceResources` \nder Wert `true` festgelegt ist, gibt der Service Aufrufe der IBM Cloud-API zum Löschen der \n ursprünglichen Quellen-VSIs/-BMs sowie ihrer angehängten Datenträger aus. Die Standardeinstellung lautet `false`. Der resultierende Vorgang ist irreversibel – Verwenden Sie diese Option nur mit Vorsicht. \\\n\\\nNach der erfolgreichen Durchführung wechselt der Status der Workload zu `state: completed`. Führen Sie die Abfrage `GET /migrations/{migration_id}/workloads/{workload_id}` durch, um die Transition zu bestätigen. Die Antwort enthält `completedAt`, nachdem die Operation abgeschlossen worden ist."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-command-short-description",
+    "translation": "Kennzeichnet eine Workload als „Abgeschlossen“."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-delete-source-resources-flag-description",
+    "translation": "Wenn der Wert 'true' lautet, werden die Ressourcen der ursprünglichen Quelleninfrastruktur nach Abschluss der BRS-Bereinigung permanent gelöscht. Dieser Vorgang ist irreversibel. Der Standardwert ist 'false'."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-mark-complete-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-long-description",
+    "translation": "Fügt eine Daten-Nutzlast-Zuordnung zur Workload hinzu. Eine Nutzlast definiert einen Quellendatenträger und legt fest, wie dieser auf dem Ziel repliziert werden soll."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-command-short-description",
+    "translation": "Fügt Payload-Zuordnungen zu einer Workload hinzu."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-data-specs-flag-description",
+    "translation": "Erforderlich. Eine oder mehrere Datenspezifikationen für diese Nutzlast. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-destination-host-id-flag-description",
+    "translation": "Erforderlich. ID des Migrationsservice des Zielhosts. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-source-host-id-flag-description",
+    "translation": "Erforderlich. ID des Migrationsservice des Quellenhosts. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-payload-create-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-long-description",
+    "translation": "Entfernt eine Payloadzuordnung aus der Workload Für die Workload darf keine aktive Ausführung vorhanden sein, die diese Nutzlast referenziert."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-command-short-description",
+    "translation": "Löscht eine Workload-Nutzlast."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-payload-id-flag-description",
+    "translation": "Erforderlich. Die Payload-ID des Migrationsservice (Format „pl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-delete-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-group-long-description",
+    "translation": "Befehle für die „WorkloadPayload“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-payload-group-short-description",
+    "translation": "Befehle für die „WorkloadPayload“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „workload-payload-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-long-description",
+    "translation": "Gibt alle Daten-Nutzlast-Zuordnungen zurück, die für die angegebene Workload registriert sind."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-command-short-description",
+    "translation": "Listet Nutzlasten für eine Workload auf."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-payload-list-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-long-description",
+    "translation": "Bricht eine akzeptierte oder aktive Workloadausführung ab. Überführt die Ausführung in den Status `canceling`. Gibt den Wert 409 zurück, wenn die Ausführung bereits den Abbruchstatus oder einen Endstatus aufweist."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-command-short-description",
+    "translation": "Bricht die Ausführung einer Workload ab."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-run-id-flag-description",
+    "translation": "Erforderlich. Die Ausführungs-ID des Migrationsservice (Format „run-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-cancel-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-create-backup-type-flag-description",
+    "translation": "Erforderlich. Typ von Sicherung, die ausgeführt werden soll. Der Standardwert ist „incremental“. Zulässige Werte: full, incremental."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-long-description",
+    "translation": "Reiht sofort eine Ausführung für die Workload unter Umgehung ihres konfigurierten Zeitplans in die Warteschlange ein. Der Server akzeptiert die Anforderung und gibt eine Ausführungs-ID zurück. Die tatsächliche Ausführung kann mit einer leichten Verzögerung beginnen, falls das System ausgelastet ist. Führen Sie die Abfrage `GET /migrations/{migration_id}/workloads/{workload_id}/runs/{run_id}` durch, um den Status abzurufen."
+  },
+  {
+    "id": "brs-migration-workload-run-create-command-short-description",
+    "translation": "Löst eine bedarfsgesteuerte Ausführung für eine Workload aus."
+  },
+  {
+    "id": "brs-migration-workload-run-create-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-create-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-long-description",
+    "translation": "Gibt den aktuellen Zustand und die Metadaten für die Ausführung einer bestimmten Workload zurück. Führen Sie mit dieser Funktion eine Abfrage des Status durch, nachdem eine bedarfsgesteuerte Ausführung ausgelöst wurde."
+  },
+  {
+    "id": "brs-migration-workload-run-get-command-short-description",
+    "translation": "Ruft eine einzelne Ausführung ab."
+  },
+  {
+    "id": "brs-migration-workload-run-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-get-run-id-flag-description",
+    "translation": "Erforderlich. Die Ausführungs-ID des Migrationsservice (Format „run-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-get-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-group-long-description",
+    "translation": "Befehle für die „WorkloadRun“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-run-group-short-description",
+    "translation": "Befehle für die „WorkloadRun“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-run-list-all-pages-flag-description",
+    "translation": "Führt mehrere Anforderungen aus, damit alle Seiten der Sammlung für „workload-run-list“ angezeigt werden."
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-long-description",
+    "translation": "Gibt den Verlauf aller Ausführungen („Geplant“ und „Bedarfsgesteuert“) für die angegebene Workload in absteigender Reihenfolge sortiert nach `startedAt` zurück"
+  },
+  {
+    "id": "brs-migration-workload-run-list-command-short-description",
+    "translation": "Listet die Ausführungen für eine Workload auf."
+  },
+  {
+    "id": "brs-migration-workload-run-list-limit-flag-description",
+    "translation": "Maximale Anzahl von Ressourcen, die pro Seite zurückgegeben werden (1–100). Der Standardwert ist 50. Der Maximalwert ist 100. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-workload-run-list-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-run-list-run-type-flag-description",
+    "translation": "Filtert nach Ausführungstyp („Geplant“ oder „Bedarfsgesteuert“). Zulässige Werte: scheduled, on_demand."
+  },
+  {
+    "id": "brs-migration-workload-run-list-start-flag-description",
+    "translation": "Paginierungscursor – der Wert von „next“ aus der vorherigen Antwort. Die maximale Länge beträgt 512 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-run-list-status-flag-description",
+    "translation": "Filtert nach Ausführungsstatus. Zulässige Listeneinträge: accepted, running, canceling, canceled, succeeded, failed. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-workload-run-list-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-long-description",
+    "translation": "Entfernt den Replikationszeitplan aus einer Workload und versetzt sie wieder in den Zustand `created`. Jede bereits in Bearbeitung befindliche Ausführung darf abgeschlossen werden."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-command-short-description",
+    "translation": "Entfernt den Zeitplan aus einer Workload."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-delete-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-long-description",
+    "translation": "Gibt den aktuellen Sicherungs- und Replikationszeitplan für die angegebene Workload zurück."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-command-short-description",
+    "translation": "Ruft den Zeitplan für eine Workload ab."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-get-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-long-description",
+    "translation": "Befehle für die „WorkloadSchedule“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-schedule-group-short-description",
+    "translation": "Befehle für die „WorkloadSchedule“-Ressource."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-flag-description",
+    "translation": "Legt den Sicherungszeitplan und die Aufbewahrungsfristen für eine Schutzrichtlinie fest. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-log-flag-description",
+    "translation": "Gibt die Zeitplaneinstellungen für die Protokollsicherung für Datenbankworkloads an. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-backup-policy-regular-flag-description",
+    "translation": "Gibt die Zeitplaneinstellungen für inkrementelle und vollständige Sicherungen mit der Aufbewahrungsfrist an. Bei Angabe von „incremental“ oder „full“ muss auch „retention“ angegeben werden. Die BRS-API gibt der Wert 400 zurück, wenn ein Zeitplan ohne Angabe von „retention“ vorhanden ist. Ist kein Zeitplanwert angegeben, wendet der Service automatisch eine standardmäßige tägliche inkrementelle Sicherung mit einer Aufbewahrungsdauer von 30 Tagen an. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-blackout-window-flag-description",
+    "translation": "Erforderlich. Liste der Unterbrechungsfenster, in denen keine neuen Ausführungen gestartet werden. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-in-progress-message",
+    "translation": "..."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-long-description",
+    "translation": "Erstellt den Replikationszeitplan für eine Workload oder ersetzt diesen vollständig. Löst die Einrichtung einer asynchronen Migration aus, wenn die Workload den Zustand `created` aufweist."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-command-short-description",
+    "translation": "Legt den Zeitplan für eine Workload fest oder ersetzt ihn."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-description-flag-description",
+    "translation": "Optionale Beschreibung des Zeitplans. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-extended-retention-flag-description",
+    "translation": "Erforderlich. Zusätzliche Aufbewahrungsrichtlinien, die zusätzlich zur regulären Aufbewahrung gelten. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist. Die maximale Länge beträgt 1000 Elemente. Die Mindestlänge beträgt 0 Elemente."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-migration-id-flag-description",
+    "translation": "Erforderlich. Die ID des Migrationsprojekts (Format „mgr-{uuid4}“). Die Länge muss 40 Zeichen betragen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-name-flag-description",
+    "translation": "Lesbarer Name für den Zeitplan bzw. die Schutzrichtlinie. Maximal zulässige Länge: 1024 Zeichen. Die Mindestlänge beträgt 1 Zeichen."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-flag-description",
+    "translation": "Steuert, wie fehlgeschlagene Ausführungen erneut ausgeführt werden. Es sollte entweder eine JSON-Zeichenfolge oder ein Pfad zu einer JSON-Datei sein, dem ein@ vorangestellt ist."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retries-flag-description",
+    "translation": "Anzahl an Wiederholungsversuchen, bevor die Ausführung als fehlgeschlagen gekennzeichnet wird. Der Höchstwert ist 10. Der Mindestwert ist 0."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-retry-options-retry-interval-mins-flag-description",
+    "translation": "Wartezeit in Minuten zwischen den einzelnen Wiederholungsversuchen. Der Höchstwert beträgt 1440. Der Mindestwert ist '1'."
+  },
+  {
+    "id": "brs-migration-workload-schedule-set-workload-id-flag-description",
+    "translation": "Erforderlich. Die Workload-ID des Migrationsservice (Format „wl-{uuid4}“). Die Länge muss 39 Zeichen betragen."
+  },
+  {
+    "id": "commands-header-help-menu",
+    "translation": "BEFEHLE"
+  },
+  {
+    "id": "config-command-long-description",
+    "translation": "Befehl zum Steuern/Anzeigen der persistenten Konfiguration globaler Optionen."
+  },
+  {
+    "id": "config-command-short-description",
+    "translation": "Steuerung der persistenten Konfiguration."
+  },
+  {
+    "id": "config-error",
+    "translation": "Plug-in konnte nicht konfiguriert werden"
+  },
+  {
+    "id": "config-get-command-long-description",
+    "translation": "Ruft den aktuell festgelegten Wert für eine bestimmte Option ab."
+  },
+  {
+    "id": "config-get-command-short-description",
+    "translation": "Gibt den aktuell festgelegten Konfigurationswert einer Option aus."
+  },
+  {
+    "id": "config-get-subcommand-long-description",
+    "translation": "Ruft den aktuell festgelegten Wert für die Option '{{.NAME}}' ab."
+  },
+  {
+    "id": "config-get-subcommand-read-error",
+    "translation": "Fehler beim Lesen des Werts."
+  },
+  {
+    "id": "config-get-subcommand-short-description",
+    "translation": "Gibt den aktuell für '{{.NAME}}' festgelegten Wert aus."
+  },
+  {
+    "id": "config-list-command-long-description",
+    "translation": "Listet alle aktuell festgelegten Konfigurationswerte auf."
+  },
+  {
+    "id": "config-list-command-short-description",
+    "translation": "Gibt die aktuell festgelegten Konfigurationswerte aus."
+  },
+  {
+    "id": "config-list-read-error",
+    "translation": "Fehler beim Lesen von '{{.NAME}}': Der Wert wird nicht angezeigt."
+  },
+  {
+    "id": "config-set-command-long-description",
+    "translation": "Legt einen neuen Konfigurationswert für eine bestimmte Option fest."
+  },
+  {
+    "id": "config-set-command-short-description",
+    "translation": "Legt einen Konfigurationswert für eine Option fest."
+  },
+  {
+    "id": "config-set-subcommand-long-description",
+    "translation": "Legt einen neuen Wert für die Option '{{.NAME}}' fest."
+  },
+  {
+    "id": "config-set-subcommand-short-description",
+    "translation": "Legt einen Wert für '{{.NAME}}' fest."
+  },
+  {
+    "id": "config-subcommand-no-value-set",
+    "translation": "Es wurde kein Wert festgelegt. Verwenden Sie den Befehl ' set', um einen Wert festzulegen."
+  },
+  {
+    "id": "config-subcommand-set-error",
+    "translation": "Fehler beim Festlegen des Konfigurationswerts."
+  },
+  {
+    "id": "config-subcommand-unset-error",
+    "translation": "Fehler beim Entfernen des Konfigurationswerts."
+  },
+  {
+    "id": "config-unset-command-long-description",
+    "translation": "Hebt die Festlegung des aktuell festgelegten Werts für eine bestimmte Option auf."
+  },
+  {
+    "id": "config-unset-command-short-description",
+    "translation": "Hebt die Festlegung des Konfigurationswerts für eine Option auf."
+  },
+  {
+    "id": "config-unset-subcommand-long-description",
+    "translation": "Hebt die Festlegung des aktuell festgelegten Werts für die Option '{{.NAME}}' auf."
+  },
+  {
+    "id": "config-unset-subcommand-short-description",
+    "translation": "Wert für '{{.NAME}}' aufheben"
+  },
+  {
+    "id": "confirm-delete",
+    "translation": "Sind Sie sicher, dass Sie löschen wollen?"
+  },
+  {
+    "id": "confirmation-error",
+    "translation": "Die Bestätigung konnte nicht erfolgen."
+  },
+  {
+    "id": "credentials-error",
+    "translation": "Das plug-in.\n konnte nicht authentifiziert werden. Sie müssen sich entweder mit 'ibmcloud login' anmelden, Berechtigungsnachweise als Umgebungsvariablen exportieren oder in einer file.\n speichern. Mehr Infos finden Sie unter https://github.com/IBM/ibm-cloud-sdk-common/blob/main/README.md#define-configuration-properties.\nError"
+  },
+  {
+    "id": "empty-error-response-message",
+    "translation": "Der Dienst hat eine Fehlerantwort ohne Inhalt zurückgegeben. Siehe Fehlerinformationen"
+  },
+  {
+    "id": "error-getting-query-param",
+    "translation": "Fehler beim Abrufen des Abfrageparameters für die nächste Seite aus der URL."
+  },
+  {
+    "id": "examples-header-help-menu",
+    "translation": "BEISPIEL"
+  },
+  {
+    "id": "extraneous-json-field",
+    "translation": "Das JSON-Flag '{{.FLAG_NAME}}' enthält ein nicht unterstütztes Feld: '{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "extraneous-json-fields",
+    "translation": "Das JSON-Flag '{{.FLAG_NAME}}' enthält mehrere nicht unterstützte Felder: '{{.FIELD_PATH}}'"
+  },
+  {
+    "id": "file-closing-error",
+    "translation": "Fehler beim Schließen der Datei '{{.FILENAME}}'"
+  },
+  {
+    "id": "file-conversion-error",
+    "translation": "Schnittstellenkonvertierung: Das Dateiargument ist nicht io.ReadCloser"
+  },
+  {
+    "id": "file-opening-error",
+    "translation": "Fehler beim Öffnen der Datei „{{.FILENAME}}“"
+  },
+  {
+    "id": "file-reading-error",
+    "translation": "Fehler beim Lesen der Datei „{{.FILENAME}}“"
+  },
+  {
+    "id": "file-response-error",
+    "translation": "Fehler beim Schreiben der Antwort in Datei „{{.FILENAME}}“"
+  },
+  {
+    "id": "final-usage-line-help-menu",
+    "translation": "Verwenden Sie \"ibmcloud {{.COMMAND_PATH}} <command> --help\" für weitere Informationen zu einem Befehl."
+  },
+  {
+    "id": "flag-validation-error-empty-string",
+    "translation": "Die erforderliche Option {{.FLAG}} darf nicht leer sein."
+  },
+  {
+    "id": "flag-validation-error-required-flag",
+    "translation": "Die Option {{.FLAG}} ist erforderlich."
+  },
+  {
+    "id": "force-flag-description",
+    "translation": "Erzwingen Sie die Operation ohne Bestätigung."
+  },
+  {
+    "id": "global-options-header-help-menu",
+    "translation": "GLOBALE OPTIONEN"
+  },
+  {
+    "id": "jmes-query-global-flag-description",
+    "translation": "JMESPath-Abfrage zur Anpassung der Ausgabe angeben."
+  },
+  {
+    "id": "jmespath-application-error",
+    "translation": "Fehler beim Anwenden der JmesPath-Abfrage auf das Ergebnis"
+  },
+  {
+    "id": "jmespath-compile-error",
+    "translation": "Fehler beim Kompilieren der folgenden JmesPath-Abfrage: '{{.QUERY}}'"
+  },
+  {
+    "id": "jmespath-queries-assertion-error",
+    "translation": "Fehler beim Festlegen der JMESPath-Abfragen. Der Argumenttyp muss \"JMESPathQueries\" lauten und nicht \"{{.TYPE}}\"."
+  },
+  {
+    "id": "json-conversion-error",
+    "translation": "Fehler beim Konvertieren des Antwortobjekts zu JSON"
+  },
+  {
+    "id": "json-parsing-error",
+    "translation": "Fehler beim Parsing des JSON-Flags '{{.FLAG_NAME}}'"
+  },
+  {
+    "id": "log-file-creation-error",
+    "translation": "Fehler beim Erstellen der Protokolldatei '{{.PATH}}':\n{{.ERROR}}\n\n"
+  },
+  {
+    "id": "missing-flags-argument-error",
+    "translation": "für Flag ist ein Argument erforderlich: {{.FLAG}}"
+  },
+  {
+    "id": "missing-required-flags-error",
+    "translation": "erforderliche(s) Flag(s) {{.FLAGS}} nicht festgelegt"
+  },
+  {
+    "id": "mutually-exclusive-fields",
+    "translation": "Die Option {{.FLAG_NAME}} schließt sich mit ihren individuell einstellbaren Unterfeldoptionen gegenseitig aus."
+  },
+  {
+    "id": "name-header-help-menu",
+    "translation": "NAME"
+  },
+  {
+    "id": "next-page-command-message",
+    "translation": "Führen Sie den Befehl 'ibmcloud {{.ARGS}}' aus, um die nächste Ergebnisseite abzurufen"
+  },
+  {
+    "id": "no-credentials",
+    "translation": "Es wurden keine Berechtigungsnachweise angegeben."
+  },
+  {
+    "id": "no-data-for-table",
+    "translation": "Es gibt nichts anzuzeigen."
+  },
+  {
+    "id": "no-service-response-error",
+    "translation": "Vom Service wurden keine Informationen zurückgegeben"
+  },
+  {
+    "id": "operation-metadata-assertion-error",
+    "translation": "Fehler beim Festlegen der Metadaten für die Operation. Der Argumenttyp muss \"OperationMetadata\" lauten und nicht \"{{.TYPE}}\"."
+  },
+  {
+    "id": "options-header-help-menu",
+    "translation": "OPTIONEN"
+  },
+  {
+    "id": "output-file-confirmation",
+    "translation": "Ausgabe in {{.FILENAME}} geschrieben"
+  },
+  {
+    "id": "output-global-flag-description",
+    "translation": "Wählen Sie als Ausgabeformat 'json', 'yaml', 'tui' oder 'table' aus."
+  },
+  {
+    "id": "parsing-error",
+    "translation": "Fehler beim Parsing des Flags „{{.FLAG_NAME}}“ als „{{.TYPE}}“"
+  },
+  {
+    "id": "prefetch-error",
+    "translation": "Das Vorabrufen der Ressource für den If-Match-Header schlug fehl."
+  },
+  {
+    "id": "quiet-global-flag-description",
+    "translation": "Unterdrückt Nachrichten mit ausführlichen Informationen."
+  },
+  {
+    "id": "response-processing-error",
+    "translation": "Die Anfrage konnte nicht gestellt werden, oder die Antwort konnte nicht bearbeitet werden. Siehe Fehlerinformationen"
+  },
+  {
+    "id": "root-command-error",
+    "translation": "Fehler bei der Befehlsausführung"
+  },
+  {
+    "id": "service-url-global-flag-description",
+    "translation": "Basisendpunkt-URL für API angeben."
+  },
+  {
+    "id": "show-help",
+    "translation": "Hilfe anzeigen"
+  },
+  {
+    "id": "suggestions",
+    "translation": "Ähnliche Befehle: \n {{.SUGGESTIONS}}\n"
+  },
+  {
+    "id": "truncated-table",
+    "translation": "Das ursprüngliche Ergebnis wurde abgeschnitten, um die Fensterbreite nicht zu überschreiten. ({{.TRUNCATED_COLUMNS}} Spalten ausgeblendet)"
+  },
+  {
+    "id": "tui-app-error",
+    "translation": "Beim Ausführen der TUI-Ansicht ist ein Fehler aufgetreten. "
+  },
+  {
+    "id": "tui-button-cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "id": "tui-button-ok",
+    "translation": "OK"
+  },
+  {
+    "id": "tui-button-quit",
+    "translation": "Beenden"
+  },
+  {
+    "id": "tui-button-save",
+    "translation": "Speichern"
+  },
+  {
+    "id": "tui-close",
+    "translation": "zurück zur vorherigen Tabelle"
+  },
+  {
+    "id": "tui-down",
+    "translation": "Nach unten verschieben"
+  },
+  {
+    "id": "tui-end",
+    "translation": "zum Ende wechseln"
+  },
+  {
+    "id": "tui-end-key",
+    "translation": "Ende"
+  },
+  {
+    "id": "tui-enter-key",
+    "translation": "eingeben"
+  },
+  {
+    "id": "tui-esc-key",
+    "translation": "ESC"
+  },
+  {
+    "id": "tui-exit-prompt",
+    "translation": "Möchten Sie die Anwendung beenden?"
+  },
+  {
+    "id": "tui-header-path",
+    "translation": "Pfad:"
+  },
+  {
+    "id": "tui-help",
+    "translation": "Hilfe anzeigen"
+  },
+  {
+    "id": "tui-help-dialog-title",
+    "translation": "Hilfe"
+  },
+  {
+    "id": "tui-home-key",
+    "translation": "Ausgangsverzeichnis"
+  },
+  {
+    "id": "tui-left",
+    "translation": "Nach links verschieben"
+  },
+  {
+    "id": "tui-pagedown",
+    "translation": "um eine Seite nach unten gehen"
+  },
+  {
+    "id": "tui-pagedown-key",
+    "translation": "vorblättern"
+  },
+  {
+    "id": "tui-pageup",
+    "translation": "um eine Seite nach oben gehen"
+  },
+  {
+    "id": "tui-pageup-key",
+    "translation": "zurückblättern"
+  },
+  {
+    "id": "tui-path",
+    "translation": "Pfad"
+  },
+  {
+    "id": "tui-quit",
+    "translation": "beenden"
+  },
+  {
+    "id": "tui-right",
+    "translation": "Nach rechts verschieben"
+  },
+  {
+    "id": "tui-save-table-dialog-title",
+    "translation": "Tabelle speichern"
+  },
+  {
+    "id": "tui-save-table-error",
+    "translation": "Fehler beim Schreiben der Tabelle in die Datei '{{.PATH}}': {{.ERROR}}"
+  },
+  {
+    "id": "tui-save-table-long",
+    "translation": "aktuelle Tabelle in eine Datei schreiben (JSON)"
+  },
+  {
+    "id": "tui-select-cell",
+    "translation": "Zelle auswählen"
+  },
+  {
+    "id": "tui-start",
+    "translation": "zum Anfang wechseln"
+  },
+  {
+    "id": "tui-up",
+    "translation": "Nach oben verschieben"
+  },
+  {
+    "id": "unknown-flag-error",
+    "translation": "Unbekanntes Flag: {{.FLAG}}"
+  },
+  {
+    "id": "unknown-shorthand-flag-error",
+    "translation": "unbekannte Kurzform des Flag: {{.UNKNOWN_SHORTHAND}} in {{.GIVEN_SHORTHANDS}}"
+  },
+  {
+    "id": "unregistered-command",
+    "translation": "'{{.COMMAND}}' ist kein registrierter Befehl. Siehe „ibmcloud {{.NAMESPACE}}-Hilfe“."
+  },
+  {
+    "id": "usage-header-help-menu",
+    "translation": "NUTZUNG"
+  },
+  {
+    "id": "version-global-flag",
+    "translation": "Version des Plug-ins."
+  },
+  {
+    "id": "version-header-help-menu",
+    "translation": "VERSION"
+  },
+  {
+    "id": "yaml-conversion-error",
+    "translation": "Fehler bei der Konvertierung des Ergebnisses zu YAML."
+  }
+]
